@@ -1,0 +1,412 @@
+{
+ "date": "2026-11-30",
+ "slot": "evening",
+ "mode": "evening",
+ "feature": "Build Your Algo",
+ "lines": [
+  {
+   "tag": "hook",
+   "text": "आज AI Dashboard ने क्या पकड़ा? कुछ selected signals देखो।",
+   "en": "What did the AI Dashboard catch today? A few selected signals."
+  },
+  {
+   "tag": "s1a",
+   "text": "Bosch Call, पाँच दिन और पाँच घंटे का high break और price बीस SMA के ऊपर।",
+   "en": "BOSCHLTD 50,500 CE — 5-day & 5-hour high break + price above 20 SMA."
+  },
+  {
+   "tag": "s1b",
+   "text": "Target two तक गया।",
+   "en": "Target 2 hit."
+  },
+  {
+   "tag": "s2a",
+   "text": "The Karur Vysya Bank Put, पंद्रह minute पे Bull Trap, breakout fail हुआ।",
+   "en": "KARURVYSYA 370 PE — Bull Trap on 15-min — breakout failed."
+  },
+  {
+   "tag": "s2b",
+   "text": "Trailing stop से move पकड़ा।",
+   "en": "Move captured with a trailing stop."
+  },
+  {
+   "tag": "s3a",
+   "text": "Nippon Life India Asset Management Put, पाँच दिन और पाँच घंटे का low break और price बीस SMA के नीचे।",
+   "en": "NAM-INDIA 1,000 PE — 5-day & 5-hour low break + price below 20 SMA."
+  },
+  {
+   "tag": "s3b",
+   "text": "Trailing stop से move पकड़ा।",
+   "en": "Move captured with a trailing stop."
+  },
+  {
+   "tag": "s4a",
+   "text": "REC Put, एक घंटे पे Bull Trap, breakout fail हुआ।",
+   "en": "RECLTD 295 PE — Bull Trap on 1-hour — breakout failed."
+  },
+  {
+   "tag": "s4b",
+   "text": "ये वाला स्टॉप लॉस हिट हुआ, इसीलिए स्टॉप लॉस हमेशा ज़रूरी है।",
+   "en": "This one hit SL — that's why SL always matters."
+  },
+  {
+   "tag": "ahead",
+   "text": "Signal आते ही phone पे alert आता है, और एक tap में अपने broker पे order, Fyers, Zerodha या Dhan।",
+   "en": "Instant phone alert the moment a signal appears — one tap to your broker: Fyers, Zerodha or Dhan."
+  },
+  {
+   "tag": "cta",
+   "text": "बाकी traders से आगे रहना है? AI Dashboard का link description में है। Follow करो, Upper Circuit Stocks।",
+   "en": "Want to stay ahead? AI Dashboard link in the description. Follow UpperCircuitStocks!"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "AAJ KE SIGNALS",
+   "sub": "Selected signals · 30 Nov",
+   "chips": [
+    "✅",
+    "✅",
+    "✅",
+    "❌"
+   ],
+   "tags": [
+    "hook"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "BOSCHLTD",
+   "contract": "BOSCHLTD 50,500 CE",
+   "time": "09:30",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "1484.05",
+   "sl": "1613.6",
+   "tgt": [
+    "1568.1",
+    "1652.15"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 09:30",
+   "sigTs": "2026-11-30T04:00:11.148Z",
+   "exitTs": "2026-11-30T04:19:00.204Z",
+   "side": "CE",
+   "tags": [
+    "s1a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "BOSCHLTD",
+   "contract": "BOSCHLTD 50,500 CE",
+   "time": "09:30",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "1484.05",
+   "sl": "1613.6",
+   "tgt": [
+    "1568.1",
+    "1652.15"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 09:30",
+   "sigTs": "2026-11-30T04:00:11.148Z",
+   "exitTs": "2026-11-30T04:19:00.204Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s1b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "KARURVYSYA",
+   "contract": "KARURVYSYA 370 PE",
+   "time": "09:45",
+   "logic": "Bull Trap on 15-min — breakout failed",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Intraday Trap",
+   "entry": "12.05",
+   "sl": "377.65",
+   "tgt": [],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-11-30T04:15:00.000Z",
+   "exitTs": "2026-11-30T04:45:00.000Z",
+   "side": "PE",
+   "tags": [
+    "s2a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "KARURVYSYA",
+   "contract": "KARURVYSYA 370 PE",
+   "time": "09:45",
+   "logic": "Bull Trap on 15-min — breakout failed",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Intraday Trap",
+   "entry": "12.05",
+   "sl": "377.65",
+   "tgt": [],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-11-30T04:15:00.000Z",
+   "exitTs": "2026-11-30T04:45:00.000Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s2b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "NAM-INDIA",
+   "contract": "NAM-INDIA 1,000 PE",
+   "time": "14:05",
+   "logic": "5-day & 5-hour low break + price below 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "32.9",
+   "sl": "41.3",
+   "tgt": [
+    "39.3",
+    "45.7"
+   ],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · STAR SETUP · 14:05",
+   "sigTs": "2026-11-30T08:35:17.069Z",
+   "exitTs": "2026-11-30T09:33:14.238Z",
+   "side": "PE",
+   "tags": [
+    "s3a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "NAM-INDIA",
+   "contract": "NAM-INDIA 1,000 PE",
+   "time": "14:05",
+   "logic": "5-day & 5-hour low break + price below 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "32.9",
+   "sl": "41.3",
+   "tgt": [
+    "39.3",
+    "45.7"
+   ],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · STAR SETUP · 14:05",
+   "sigTs": "2026-11-30T08:35:17.069Z",
+   "exitTs": "2026-11-30T09:33:14.238Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s3b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig4.png",
+   "n": 4,
+   "name": "RECLTD",
+   "contract": "RECLTD 295 PE",
+   "time": "11:15",
+   "logic": "Bull Trap on 1-hour — breakout failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "7.8",
+   "sl": "298.7",
+   "tgt": [],
+   "chart": "sig4",
+   "mode": "signal",
+   "title": "SIGNAL 4 · INTRADAY TRAP · 11:15",
+   "sigTs": "2026-11-30T05:45:00.000Z",
+   "exitTs": "2026-11-30T07:45:00.000Z",
+   "side": "PE",
+   "tags": [
+    "s4a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig4.png",
+   "n": 4,
+   "name": "RECLTD",
+   "contract": "RECLTD 295 PE",
+   "time": "11:15",
+   "logic": "Bull Trap on 1-hour — breakout failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "7.8",
+   "sl": "298.7",
+   "tgt": [],
+   "chart": "sig4",
+   "mode": "signal",
+   "title": "SIGNAL 4 · INTRADAY TRAP · 11:15",
+   "sigTs": "2026-11-30T05:45:00.000Z",
+   "exitTs": "2026-11-30T07:45:00.000Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s4b"
+   ]
+  },
+  {
+   "kind": "ahead",
+   "shot": "brokers.png",
+   "clip": "21.mp4",
+   "clipStart": 8,
+   "tags": [
+    "ahead"
+   ]
+  },
+  {
+   "kind": "cta",
+   "tags": [
+    "cta"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "name": "brokers",
+   "url": "https://app.uppercircuitstocks.com/home.html",
+   "kind": "match",
+   "match": [
+    "TRADE FROM SIGNAL CARDS"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig1",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "BOSCHLTD 50,500 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig2",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=trap",
+   "kind": "card",
+   "match": [
+    "KARURVYSYA 370 PE"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig3",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "NAM-INDIA 1,000 PE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig4",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=trap",
+   "kind": "card",
+   "match": [
+    "RECLTD 295 PE"
+   ],
+   "clip": null
+  }
+ ],
+ "charts": [
+  {
+   "key": "sig1",
+   "symbol": "BOSCHLTD",
+   "when": "day"
+  },
+  {
+   "key": "sig2",
+   "symbol": "KARURVYSYA",
+   "when": "day"
+  },
+  {
+   "key": "sig3",
+   "symbol": "NAM-INDIA",
+   "when": "day"
+  },
+  {
+   "key": "sig4",
+   "symbol": "RECLTD",
+   "when": "day"
+  }
+ ],
+ "meta": {
+  "poolSize": 47,
+  "winners": 3,
+  "slHits": 7,
+  "picks": [
+   {
+    "src": "star",
+    "name": "BOSCHLTD",
+    "side": "CE",
+    "strike": "50500",
+    "outcome": "T2",
+    "ts": "2026-11-30T04:00:11.148Z"
+   },
+   {
+    "src": "trap",
+    "name": "KARURVYSYA",
+    "side": "PE",
+    "strike": "370",
+    "outcome": "TRAIL",
+    "ts": "2026-11-30T04:15:00.000Z"
+   },
+   {
+    "src": "star",
+    "name": "NAM-INDIA",
+    "side": "PE",
+    "strike": "1000",
+    "outcome": "TRAIL",
+    "ts": "2026-11-30T08:35:17.069Z"
+   },
+   {
+    "src": "trap",
+    "name": "RECLTD",
+    "side": "PE",
+    "strike": "295",
+    "outcome": "SL",
+    "ts": "2026-11-30T05:45:00.000Z"
+   }
+  ]
+ }
+}
