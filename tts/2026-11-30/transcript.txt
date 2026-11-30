@@ -1,0 +1,36 @@
+intro
+  script: Hello traders! thirty November के Nifty levels, चलो देखते हैं।
+  heard:  3. Hello traders 4. Thirteen November's nifty levels 5. Chalo deekhte hai
+prev
+  script: लास्ट सेशन में Nifty two hundred seventy seven points नीचे, twenty five thousand six hundred seven पे close हुआ।
+  heard:  लाजगस्ट सेश्छन में निफ्टी ती होठबी श्वोंटीच निचाठ की दीचई निचे दीख्ची तीटी थी. विस्तबादे ऩुना हो ती थी. ख़्वा सेशन में निख्टी, तीची तीटु हंआई.
+pivot
+  script: आज का pivot है, twenty five thousand six hundred ninety four।
+  heard:  आज का पाई वोट है, 25,694
+r1
+  script: ऊपर first resistance है, twenty five thousand eight hundred twenty two,
+  heard:  उपर फर्स्ट्रशिस्टन्स है, 25,822
+r2
+  script: उसके बाद, twenty six thousand thirty seven।
+  heard:  उसके बाद 26,037
+s1
+  script: नीचे first support, twenty five thousand four hundred seventy nine,
+  heard:  नीचे फिर्स सबच्वोट, 25479
+s2
+  script: और फिर, twenty five thousand three hundred fifty one।
+  heard:  और पेर 25351
+bear
+  script: अगर Nifty twenty five thousand six hundred ninety four के नीचे ही रहता है, तो pressure बना रहेगा, और twenty five thousand four hundred seventy nine test हो सकता है।
+  heard:  अगर निव्टी 25,694 के नीचे ही रहता है, तो प्रेशा बना रहेगा. और 25,479 तेस्त हो सकता है.
+bull
+  script: लेकिन अगर twenty five thousand seven hundred thirty eight के ऊपर निकला, तो twenty five thousand eight hundred twenty two तक recovery आ सकती है।
+  heard:  लेकिन अगर 25,738 के उपर निकला, तो 25,822 तक रेकावरी आसकती है.
+dash
+  script: और हाँ, Upper Circuit Stocks के AI Dashboard पे मिलेंगे, Stock Screeners, Heat Map, Nifty Overview, और detailed Stock Research।
+  heard:  और हा, अपthern concern stocks के AI dashboard Mealinga spoke, Sheikh Stox kliners, HEAT map Nifty overview ॐॉॉ and detailed stock research ॐॉॉ casing
+dash2
+  script: Link description में है, एक बार ज़रूर check करो।
+  heard:  लिंक दिस्क्र्ट्शन में है, एक बार ज़ोर चेक करो.
+cta
+  script: Levels save कर लो, और रोज़ सुबह के लिए follow करो, Upper Circuit Stocks।
+  heard:  लेवल सेव कर लो, और रो सुभा के लिए फोलो करो अपर सर्किट स्टोक्स
