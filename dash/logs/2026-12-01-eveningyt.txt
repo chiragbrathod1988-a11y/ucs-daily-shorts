@@ -1,0 +1,4 @@
+saved dash/2026-12-01/eveningyt-raw.json
+{"mode": "spotlight", "lines": 5, "shots": ["feature"], "meta": {"poolSize": 42, "winners": 3, "slHits": 10}}
+ok feature
+OK 2026-12-01:eveningyt

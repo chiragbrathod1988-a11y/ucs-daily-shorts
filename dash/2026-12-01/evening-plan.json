@@ -1,0 +1,419 @@
+{
+ "date": "2026-12-01",
+ "slot": "evening",
+ "mode": "evening",
+ "feature": "Paper Trading Terminal",
+ "lines": [
+  {
+   "tag": "hook",
+   "text": "आज AI Dashboard ने क्या पकड़ा? कुछ selected signals देखो।",
+   "en": "What did the AI Dashboard catch today? A few selected signals."
+  },
+  {
+   "tag": "s1a",
+   "text": "Adani Green Energy Put, पाँच दिन और पाँच घंटे का low break और price बीस SMA के नीचे।",
+   "en": "ADANIGREEN 1,220 PE — 5-day & 5-hour low break + price below 20 SMA."
+  },
+  {
+   "tag": "s1b",
+   "text": "Trailing stop से move पकड़ा।",
+   "en": "Move captured with a trailing stop."
+  },
+  {
+   "tag": "s2a",
+   "text": "Nifty Call, gap के बाद candle और volume में mismatch।",
+   "en": "NIFTY 25,950 CE — Gap + candle/volume mismatch."
+  },
+  {
+   "tag": "s2b",
+   "text": "Target two तक गया।",
+   "en": "Target 2 hit."
+  },
+  {
+   "tag": "s3a",
+   "text": "Bharat Heavy Electricals Call, पाँच दिन और पाँच घंटे का high break और price बीस SMA के ऊपर।",
+   "en": "BHEL 450 CE — 5-day & 5-hour high break + price above 20 SMA."
+  },
+  {
+   "tag": "s3b",
+   "text": "Target one hit हुआ।",
+   "en": "Target 1 hit."
+  },
+  {
+   "tag": "s4a",
+   "text": "Data Patterns (India) Put, पंद्रह minute पे Bull Trap, breakout fail हुआ।",
+   "en": "DATAPATTNS 4,400 PE — Bull Trap on 15-min — breakout failed."
+  },
+  {
+   "tag": "s4b",
+   "text": "ये वाला स्टॉप लॉस हिट हुआ, इसीलिए स्टॉप लॉस हमेशा ज़रूरी है।",
+   "en": "This one hit SL — that's why SL always matters."
+  },
+  {
+   "tag": "ahead",
+   "text": "Signal आते ही phone पे alert आता है, और एक tap में अपने broker पे order, Fyers, Zerodha या Dhan।",
+   "en": "Instant phone alert the moment a signal appears — one tap to your broker: Fyers, Zerodha or Dhan."
+  },
+  {
+   "tag": "cta",
+   "text": "बाकी traders से आगे रहना है? AI Dashboard का link description में है। Follow करो, Upper Circuit Stocks।",
+   "en": "Want to stay ahead? AI Dashboard link in the description. Follow UpperCircuitStocks!"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "AAJ KE SIGNALS",
+   "sub": "Selected signals · 1 Dec",
+   "chips": [
+    "✅",
+    "✅",
+    "✅",
+    "❌"
+   ],
+   "tags": [
+    "hook"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "ADANIGREEN",
+   "contract": "ADANIGREEN 1,220 PE",
+   "time": "09:36",
+   "logic": "5-day & 5-hour low break + price below 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "43.85",
+   "sl": "48.25",
+   "tgt": [
+    "51.35",
+    "58.85"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 09:36",
+   "sigTs": "2026-12-01T04:06:04.125Z",
+   "exitTs": "2026-12-01T04:15:00.265Z",
+   "side": "PE",
+   "tags": [
+    "s1a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "ADANIGREEN",
+   "contract": "ADANIGREEN 1,220 PE",
+   "time": "09:36",
+   "logic": "5-day & 5-hour low break + price below 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "43.85",
+   "sl": "48.25",
+   "tgt": [
+    "51.35",
+    "58.85"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 09:36",
+   "sigTs": "2026-12-01T04:06:04.125Z",
+   "exitTs": "2026-12-01T04:15:00.265Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s1b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "NIFTY",
+   "contract": "NIFTY 25,950 CE",
+   "time": "13:02",
+   "logic": "Gap + candle/volume mismatch",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Index Options",
+   "entry": "27",
+   "sl": "26006",
+   "tgt": [
+    "26038.6",
+    "26060.6"
+   ],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · INDEX OPTIONS · 13:02",
+   "sigTs": "2026-12-01T07:32:05.087Z",
+   "exitTs": "2026-12-01T09:18:01.120Z",
+   "side": "CE",
+   "tags": [
+    "s2a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "NIFTY",
+   "contract": "NIFTY 25,950 CE",
+   "time": "13:02",
+   "logic": "Gap + candle/volume mismatch",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Index Options",
+   "entry": "27",
+   "sl": "26006",
+   "tgt": [
+    "26038.6",
+    "26060.6"
+   ],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · INDEX OPTIONS · 13:02",
+   "sigTs": "2026-12-01T07:32:05.087Z",
+   "exitTs": "2026-12-01T09:18:01.120Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s2b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "BHEL",
+   "contract": "BHEL 450 CE",
+   "time": "14:41",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 1 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "15.4",
+   "sl": "16.93",
+   "tgt": [
+    "16.92",
+    "18.44"
+   ],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · STAR SETUP · 14:41",
+   "sigTs": "2026-12-01T09:11:07.098Z",
+   "exitTs": "2026-12-01T09:48:00.244Z",
+   "side": "CE",
+   "tags": [
+    "s3a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "BHEL",
+   "contract": "BHEL 450 CE",
+   "time": "14:41",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 1 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "15.4",
+   "sl": "16.93",
+   "tgt": [
+    "16.92",
+    "18.44"
+   ],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · STAR SETUP · 14:41",
+   "sigTs": "2026-12-01T09:11:07.098Z",
+   "exitTs": "2026-12-01T09:48:00.244Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s3b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig4.png",
+   "n": 4,
+   "name": "DATAPATTNS",
+   "contract": "DATAPATTNS 4,400 PE",
+   "time": "09:45",
+   "logic": "Bull Trap on 15-min — breakout failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "212.45",
+   "sl": "4490",
+   "tgt": [],
+   "chart": "sig4",
+   "mode": "signal",
+   "title": "SIGNAL 4 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-12-01T04:15:00.000Z",
+   "exitTs": "2026-12-01T05:15:00.000Z",
+   "side": "PE",
+   "tags": [
+    "s4a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig4.png",
+   "n": 4,
+   "name": "DATAPATTNS",
+   "contract": "DATAPATTNS 4,400 PE",
+   "time": "09:45",
+   "logic": "Bull Trap on 15-min — breakout failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "212.45",
+   "sl": "4490",
+   "tgt": [],
+   "chart": "sig4",
+   "mode": "signal",
+   "title": "SIGNAL 4 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-12-01T04:15:00.000Z",
+   "exitTs": "2026-12-01T05:15:00.000Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s4b"
+   ]
+  },
+  {
+   "kind": "ahead",
+   "shot": "brokers.png",
+   "clip": "21.mp4",
+   "clipStart": 8,
+   "tags": [
+    "ahead"
+   ]
+  },
+  {
+   "kind": "cta",
+   "tags": [
+    "cta"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "name": "brokers",
+   "url": "https://app.uppercircuitstocks.com/home.html",
+   "kind": "match",
+   "match": [
+    "TRADE FROM SIGNAL CARDS"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig1",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "ADANIGREEN 1,220 PE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig2",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=idx",
+   "kind": "card",
+   "match": [
+    "NIFTY 25,950 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig3",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "BHEL 450 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig4",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=trap",
+   "kind": "card",
+   "match": [
+    "DATAPATTNS 4,400 PE"
+   ],
+   "clip": null
+  }
+ ],
+ "charts": [
+  {
+   "key": "sig1",
+   "symbol": "ADANIGREEN",
+   "when": "day"
+  },
+  {
+   "key": "sig2",
+   "symbol": "NIFTYFUT",
+   "when": "day"
+  },
+  {
+   "key": "sig3",
+   "symbol": "BHEL",
+   "when": "day"
+  },
+  {
+   "key": "sig4",
+   "symbol": "DATAPATTNS",
+   "when": "day"
+  }
+ ],
+ "meta": {
+  "poolSize": 42,
+  "winners": 3,
+  "slHits": 10,
+  "picks": [
+   {
+    "src": "star",
+    "name": "ADANIGREEN",
+    "side": "PE",
+    "strike": "1220",
+    "outcome": "TRAIL",
+    "ts": "2026-12-01T04:06:04.125Z"
+   },
+   {
+    "src": "index",
+    "name": "NIFTY",
+    "side": "CE",
+    "strike": "25950",
+    "outcome": "T2",
+    "ts": "2026-12-01T07:32:05.087Z"
+   },
+   {
+    "src": "star",
+    "name": "BHEL",
+    "side": "CE",
+    "strike": "450",
+    "outcome": "T1",
+    "ts": "2026-12-01T09:11:07.098Z"
+   },
+   {
+    "src": "trap",
+    "name": "DATAPATTNS",
+    "side": "PE",
+    "strike": "4400",
+    "outcome": "SL",
+    "ts": "2026-12-01T04:15:00.000Z"
+   }
+  ]
+ }
+}
