@@ -1,0 +1,12 @@
+saved dash/2026-12-02/evening-raw.json
+{"mode": "evening", "lines": 11, "shots": ["brokers", "sig1", "sig2", "sig3", "sig4"], "meta": {"poolSize": 46, "winners": 3, "slHits": 11, "picks": [{"src": "index", "name": "FINNIFTY", "side": "CE", "strike": "28550", "outcome": "T2", "ts": "2026-12-02T04:57:04.194Z"}, {"src": "trap", "name": "UJJIVANSFB", "side": "CE", "strike": "57", "outcome": "TRAIL", "ts": "2026-12-02T05:00:00.000Z"}, {"src": "star", "name": "FORCEMOT", "side": "CE", "strike": "22500", "outcome": "TRAIL", "ts": "2026-12-02T05:02:13.153Z"}, {"src": "star", "name": "CHOLAFIN", "side": "PE", "strike": "1760", "outcome": "SL", "ts": "2026-12-02T04:40:03.076Z"}]}}
+ok brokers
+ok sig1
+ok sig2
+ok sig3
+ok sig4
+chart ok sig1 FINNIFTY26DECFUT 2026-12-02 77
+chart ok sig2 UJJIVANSFB 2026-12-02 75
+chart ok sig3 FORCEMOT 2026-12-02 75
+chart ok sig4 CHOLAFIN 2026-12-02 75
+OK 2026-12-02:evening

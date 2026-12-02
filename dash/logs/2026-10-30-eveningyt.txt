@@ -1,3 +1,4 @@
-{"mode": "spotlight", "lines": 5, "shots": ["feature"], "meta": {"poolSize": 42, "winners": 3, "slHits": 7}}
+saved dash/2026-10-30/eveningyt-raw.json
+{"mode": "spotlight", "lines": 5, "shots": ["feature"], "meta": {"poolSize": 53, "winners": 3, "slHits": 10}}
 ok feature
 OK 2026-10-30:eveningyt
