@@ -1,4 +1,3 @@
-saved dash/2026-12-04/morning-raw.json
 {"mode": "morning", "lines": 8, "shots": ["snapshot", "heatmap", "feature"], "meta": {"nifty": {"ltp": 0, "chp": 0, "ch": 0}, "bankNifty": {"ltp": 0, "chp": 0, "ch": 0}, "vix": {"ltp": 0, "chp": 0}, "breadth": {"advancing": 958, "declining": 1213, "mood_label": "Bearish"}, "strong": ["Healthcare", "2.04"], "weak": ["Financial Services", "-0.66"], "feature": "Build Your Algo", "marketDate": "2026-12-03"}}
 ok snapshot
 ok heatmap
