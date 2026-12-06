@@ -1,0 +1,68 @@
+name: Reference reel teardown (yt-dlp + Whisper, free)
+# Push refs/requests/<name>.json: {"url": "https://www.instagram.com/reel/..."}  (or a YouTube Shorts URL)
+# Produces refs/<name>/video.mp4 (720p, with sound), frames/f%03d.jpg (1 per second), sheet.jpg,
+# transcript.txt (Hindi/Hinglish, timed), info.json (caption, views, likes when available), log.txt
+on:
+  push:
+    branches: [main]
+    paths: ["refs/requests/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: refgrab
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -U yt-dlp faster-whisper numpy
+      - name: Download, frames, transcript
+        env:
+          IG_COOKIES: ${{ secrets.IG_COOKIES }}
+        run: |
+          [ -n "$IG_COOKIES" ] && printf '%s' "$IG_COOKIES" > /tmp/cookies.txt
+          for f in refs/requests/*.json; do
+            [ -e "$f" ] || continue
+            n=$(basename "$f" .json); d=refs/$n; mkdir -p $d/frames
+            [ -f $d/transcript.txt ] && continue
+            url=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['url'])" "$f")
+            ( set -e
+              C=""; [ -f /tmp/cookies.txt ] && C="--cookies /tmp/cookies.txt"
+              yt-dlp $C -q --write-info-json -f "b[height<=1280]/bv*+ba/b" -o "$d/raw.%(ext)s" "$url"
+              src=$(ls $d/raw.* | grep -v info.json | head -1)
+              ffmpeg -v error -y -i "$src" -vf "scale=720:-2" -c:v libx264 -crf 24 -preset veryfast -c:a aac -b:a 96k -movflags +faststart $d/video.mp4
+              rm -f "$src"
+              python3 - "$d" <<'PY'
+          import json, sys, glob
+          d = sys.argv[1]; j = json.load(open(glob.glob(d + "/raw*.info.json")[0]))
+          keep = {k: j.get(k) for k in ["title", "description", "uploader", "channel", "view_count", "like_count", "comment_count", "duration", "upload_date", "webpage_url"]}
+          json.dump(keep, open(d + "/info.json", "w"), ensure_ascii=False, indent=1)
+          PY
+              rm -f $d/raw*.info.json
+              ffmpeg -v error -y -i $d/video.mp4 -vf "fps=1,scale=360:-2" $d/frames/f%03d.jpg
+              ffmpeg -v error -y -i $d/video.mp4 -vf "fps=1/2,scale=180:-2,tile=8x4" -frames:v 1 $d/sheet.jpg
+              python3 - "$d" <<'PY'
+          import sys, subprocess, numpy as np
+          from faster_whisper import WhisperModel
+          d = sys.argv[1]
+          pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", d + "/video.mp4", "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], check=True, capture_output=True).stdout
+          m = WhisperModel("medium", compute_type="int8")
+          segs, info = m.transcribe(np.frombuffer(pcm, np.float32), beam_size=5, vad_filter=True)
+          with open(d + "/transcript.txt", "w") as o:
+              o.write(f"# language {info.language} p={info.language_probability:.2f}\n")
+              for s in segs:
+                  o.write(f"[{s.start:6.1f}-{s.end:6.1f}] {s.text.strip()}\n")
+          PY
+            ) > $d/log.txt 2>&1 || echo "FAILED, see $d/log.txt"
+            tail -5 $d/log.txt
+          done
+      - name: Commit
+        run: |
+          git config user.name "ucs-ref-bot"; git config user.email "actions@users.noreply.github.com"
+          git add refs/
+          git diff --cached --quiet && exit 0
+          git commit -m "Reference teardown"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
