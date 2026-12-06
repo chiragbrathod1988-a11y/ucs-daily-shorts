@@ -1,0 +1,23 @@
+{
+ "ig": {
+  "ok": true,
+  "dry_run": true,
+  "kind": "reel",
+  "container": "17940944928414196",
+  "status": "FINISHED"
+ },
+ "story": {
+  "ok": true,
+  "dry_run": true,
+  "kind": "story",
+  "container": "17940945168414196",
+  "status": "FINISHED"
+ },
+ "yt": {
+  "ok": true,
+  "video_id": "Qo5k4W06_TU",
+  "url": "https://www.youtube.com/watch?v=Qo5k4W06_TU",
+  "privacy": "private"
+ },
+ "dry_run": true
+}

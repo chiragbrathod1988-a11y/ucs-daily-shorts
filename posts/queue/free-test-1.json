@@ -1,5 +1,0 @@
-{"video": "tests/free/test-clip.mp4",
- "caption": "Test of the free posting pipeline (never published).",
- "ig": true, "story": true, "cover_ms": 1000,
- "yt": {"title": "Free pipeline test (private)", "description": "Private test upload. Will be deleted.", "tags": ["test"], "privacy": "private"},
- "dry_run": true}
