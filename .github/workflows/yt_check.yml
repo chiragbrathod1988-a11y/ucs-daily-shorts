@@ -1,0 +1,53 @@
+name: YouTube token check (read-only)
+# Run by hand. Never prints secrets. Writes the channel the token belongs to into posts/yt_check.json
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe YouTube Data API
+        env:
+          CID: ${{ secrets.YT_CLIENT_ID }}
+          CSEC: ${{ secrets.YT_CLIENT_SECRET }}
+          RT: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          mkdir -p posts
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          cid, csec, rt = (os.environ[k].strip() for k in ("CID", "CSEC", "RT"))
+          out = {"have": {"client_id": bool(cid), "client_secret": bool(csec), "refresh_token": bool(rt)}}
+          try:
+              data = urllib.parse.urlencode({"client_id": cid, "client_secret": csec, "refresh_token": rt, "grant_type": "refresh_token"}).encode()
+              with urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data, timeout=30) as r:
+                  tok = json.load(r)
+              at = tok["access_token"]
+              out["token_scopes"] = tok.get("scope")
+              req = urllib.request.Request("https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true",
+                                           headers={"Authorization": "Bearer " + at})
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  ch = json.load(r)
+              out["channels"] = [{"id": c["id"], "title": c["snippet"]["title"], "customUrl": c["snippet"].get("customUrl"),
+                                  "subscribers": c["statistics"].get("subscriberCount"), "videos": c["statistics"].get("videoCount")}
+                                 for c in ch.get("items", [])]
+          except urllib.error.HTTPError as e:
+              try: out["error"] = json.load(e)
+              except Exception: out["error"] = str(e)
+          except Exception as e:
+              out["error"] = repr(e)
+          s = json.dumps(out, indent=1)
+          for v in (cid, csec, rt):
+              if v: s = s.replace(v, "***")
+          open("posts/yt_check.json", "w").write(s)
+          print(s)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "ucs-yt-bot"; git config user.email "actions@users.noreply.github.com"
+          git add posts/yt_check.json
+          git diff --cached --quiet && exit 0
+          git commit -m "YT token check"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
