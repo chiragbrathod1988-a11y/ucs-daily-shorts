@@ -1,0 +1,21 @@
+# language en p=1.00
+[   0.0-   3.7] This clod skill lets you create unlimited reels in any style.
+[   3.7-   5.0] Let me show you how it works.
+[   5.0-   6.8] These reels are made programmatically,
+[   6.8-   8.3] not by an AI video model.
+[   8.3-  10.3] First, you might think they won't go viral.
+[  10.3-  14.0] I myself got over 17,000 followers in two weeks with them
+[  14.0-  15.7] and over 1 million views.
+[  15.7-  17.8] Second, you might think it's hard to use,
+[  17.8-  20.0] but you type one line, like make a reel
+[  20.0-  22.5] about why IKEA makes you walk through the whole store,
+[  22.5-  24.7] and it writes the script, records the voiceover,
+[  24.7-  27.2] animates every scene and renders the file.
+[  27.2-  29.4] Third, you might think they'll all look the same.
+[  29.4-  31.9] They don't, because it builds from a library of scenes
+[  31.9-  33.7] taken from my own viral reels,
+[  33.7-  36.4] with hook patterns, pacing rules, and kinetic captions
+[  36.4-  38.2] decoded from what actually worked.
+[  38.2-  39.5] And before you see anything,
+[  39.5-  42.2] it scores its own motion and fixes the weak moments.
+[  42.2-  44.4] Comment skill, and I'll send you the system.
