@@ -1,0 +1,54 @@
+name: Instagram token check (read-only)
+# Run by hand. Never prints the token. Writes non-secret results (ids, username, scopes) to posts/ig_check.json
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe Graph API
+        env:
+          T: ${{ secrets.IG_TOKEN }}
+        run: |
+          mkdir -p posts
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse
+          T = os.environ["T"].strip()
+          out = {"token_len": len(T), "token_prefix": T[:3]}
+          def get(base, path, **q):
+              q["access_token"] = T
+              url = f"{base}/{path}?{urllib.parse.urlencode(q)}"
+              try:
+                  with urllib.request.urlopen(url, timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  try: return {"error": json.load(e)}
+                  except Exception: return {"error": str(e)}
+          FB = "https://graph.facebook.com/v21.0"
+          IG = "https://graph.instagram.com/v21.0"
+          out["fb_me"] = get(FB, "me", fields="id,name")
+          out["fb_accounts"] = get(FB, "me/accounts", fields="name,instagram_business_account{id,username}")
+          dbg = get(FB, "debug_token", input_token=T)
+          d = dbg.get("data", {}) if isinstance(dbg, dict) else {}
+          out["debug"] = {k: d.get(k) for k in ["type", "app_id", "is_valid", "expires_at", "scopes", "granular_scopes"]} if d else dbg
+          out["ig_me"] = get(IG, "me", fields="user_id,username,account_type")
+          ids = set()
+          for g in (d.get("granular_scopes") or []):
+              for t in g.get("target_ids") or []:
+                  ids.add(t)
+          out["ig_users"] = {i: get(FB, i, fields="id,username,name") for i in ids}
+          s = json.dumps(out, indent=1)
+          s = s.replace(T, "***")
+          open("posts/ig_check.json", "w").write(s)
+          print(s)
+          PY
+      - name: Commit
+        run: |
+          git config user.name "ucs-ig-bot"; git config user.email "actions@users.noreply.github.com"
+          git add posts/ig_check.json
+          git diff --cached --quiet && exit 0
+          git commit -m "IG token check"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
