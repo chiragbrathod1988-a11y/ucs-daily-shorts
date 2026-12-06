@@ -1,0 +1,75 @@
+{
+ "token_len": 254,
+ "token_prefix": "EAA",
+ "fb_me": {
+  "id": "122105365971566242",
+  "name": "UCS Poster System User"
+ },
+ "fb_accounts": {
+  "data": []
+ },
+ "debug": {
+  "error": {
+   "error": {
+    "message": "(#100) You must provide an app access token, or a user access token that is an owner or developer of the app",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "AlX9sR42UbLDgTucDdUyGXX"
+   }
+  }
+ },
+ "ig_me": {
+  "error": {
+   "error": {
+    "message": "Invalid OAuth access token - Cannot parse access token",
+    "type": "OAuthException",
+    "code": 190,
+    "fbtrace_id": "AN8V2JrFqQIQa5pcxktQzdk"
+   }
+  }
+ },
+ "ig_users": {},
+ "me_fields": {
+  "error": {
+   "error": {
+    "message": "(#100) Tried accessing nonexisting field (business)",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "Aapsoil6Qrzit44xp7UEYXU"
+   }
+  }
+ },
+ "me_businesses": {
+  "error": {
+   "error": {
+    "message": "(#100) Missing Permission",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "A7JJsPFmnl6IsTyiEKiJnV1"
+   }
+  }
+ },
+ "me_ig_accounts": {
+  "error": {
+   "error": {
+    "message": "(#100) Tried accessing nonexisting field (instagram_accounts)",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "ASf_ZHabeJSJ4Op2z_uBcOa"
+   }
+  }
+ },
+ "me_assigned_ig": {
+  "data": [
+   {
+    "id": "17841472425877644"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "QVFIVGJpUU5XZAlRFUXc2UFFnNmM3bndDRmlPM2pwLTdpM2g3WGNtR19TUXlsU2VZAZAXR4MUcwMXgwVlRkVXBVcGlqVDNpZAnBOX2lDZAXQyTDZAFSVNZASlpfX0hn",
+    "after": "QVFIVGJpUU5XZAlRFUXc2UFFnNmM3bndDRmlPM2pwLTdpM2g3WGNtR19TUXlsU2VZAZAXR4MUcwMXgwVlRkVXBVcGlqVDNpZAnBOX2lDZAXQyTDZAFSVNZASlpfX0hn"
+   }
+  }
+ }
+}
