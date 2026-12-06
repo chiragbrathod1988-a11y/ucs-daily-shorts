@@ -1,0 +1,116 @@
+{
+ "token_len": 254,
+ "token_prefix": "EAA",
+ "fb_me": {
+  "id": "122105365971566242",
+  "name": "UCS Poster System User"
+ },
+ "fb_accounts": {
+  "data": []
+ },
+ "debug": {
+  "error": {
+   "error": {
+    "message": "(#100) You must provide an app access token, or a user access token that is an owner or developer of the app",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "AmgdZQn4iTGiEZZwQkxPwf3"
+   }
+  }
+ },
+ "ig_me": {
+  "error": {
+   "error": {
+    "message": "Invalid OAuth access token - Cannot parse access token",
+    "type": "OAuthException",
+    "code": 190,
+    "fbtrace_id": "A8wTFKBmxEsZnn8xaZ0ufxm"
+   }
+  }
+ },
+ "ig_users": {},
+ "me_fields": {
+  "error": {
+   "error": {
+    "message": "(#100) Tried accessing nonexisting field (business)",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "A-HeyJ9WqC0C9-wuLpYZXZJ"
+   }
+  }
+ },
+ "me_businesses": {
+  "error": {
+   "error": {
+    "message": "(#100) Missing Permission",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "Ag022_q3qFvqUO9b6EXifdb"
+   }
+  }
+ },
+ "me_ig_accounts": {
+  "error": {
+   "error": {
+    "message": "(#100) Tried accessing nonexisting field (instagram_accounts)",
+    "type": "OAuthException",
+    "code": 100,
+    "fbtrace_id": "APjtbu3vXCuDIylwXgO4-DN"
+   }
+  }
+ },
+ "me_assigned_ig": {
+  "data": [
+   {
+    "id": "17841472425877644"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "QVFIVGJpUU5XZAlRFUXc2UFFnNmM3bndDRmlPM2pwLTdpM2g3WGNtR19TUXlsU2VZAZAXR4MUcwMXgwVlRkVXBVcGlqVDNpZAnBOX2lDZAXQyTDZAFSVNZASlpfX0hn",
+    "after": "QVFIVGJpUU5XZAlRFUXc2UFFnNmM3bndDRmlPM2pwLTdpM2g3WGNtR19TUXlsU2VZAZAXR4MUcwMXgwVlRkVXBVcGlqVDNpZAnBOX2lDZAXQyTDZAFSVNZASlpfX0hn"
+   }
+  }
+ },
+ "ig_17841472425877644": {
+  "id": "17841472425877644",
+  "followers_count": 9097,
+  "media_count": 297,
+  "name": "Chirag Rathod",
+  "username": "uppercircuitstocks"
+ },
+ "ig_17841472425877644_publish_limit": {
+  "data": [
+   {
+    "quota_usage": 12,
+    "config": {
+     "quota_total": 100,
+     "quota_duration": 86400
+    }
+   }
+  ]
+ },
+ "ig_17841472425877644_recent": {
+  "data": [
+   {
+    "id": "18355061200253222",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgmfxsfJ4pH/",
+    "timestamp": "2026-12-06T09:08:50+0000"
+   },
+   {
+    "id": "18180562276453762",
+    "media_type": "VIDEO",
+    "permalink": "https://www.instagram.com/reel/DgkqVtczs75/",
+    "timestamp": "2026-12-05T16:02:38+0000"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "QVFIVGI5SDlPZAXBnc19HbDRfazJ5a21iVms1VFZAydGtTaHhMdXFJOUQ3SkRyWG9qMEdzVDNKWmg5WVd6cGhYV1hJVWxTMXJ4UXZAPTjJfRkU3elFJVW5fRUln",
+    "after": "QVFIVHd6dkVFTGtLX2dBOUFRcV9QbjFHcnVMYS0yRVJxNkFlLUdsazUtT1g5V3hUR1JNR0pxUnFlZA1BPN2M1Q3hPX1Jfbms1SlV6VnJaZAkIycFNtVlBfWWxn"
+   },
+   "next": "https://graph.facebook.com/v27.0/17841472425877644/media?fields=id%2Cmedia_type%2Ctimestamp%2Cpermalink&limit=2&access_token=***&after=QVFIVHd6dkVFTGtLX2dBOUFRcV9QbjFHcnVMYS0yRVJxNkFlLUdsazUtT1g5V3hUR1JNR0pxUnFlZA1BPN2M1Q3hPX1Jfbms1SlV6VnJaZAkIycFNtVlBfWWxn"
+  }
+ }
+}
