@@ -1,0 +1,21 @@
+WARNING: [youtube] No supported JavaScript runtime could be found. Only deno is enabled by default; to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one
+WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing
+ERROR: [youtube] -VuRXAf-SkM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+ls: cannot access 'refs/voice2/raw.*': No such file or directory
+[in#0 @ 0x574ba604fd00] Error opening input: No such file or directory
+Error opening input file .
+Error opening input files: No such file or directory
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+IndexError: list index out of range
+[in#0 @ 0x64c1633d4c40] Error opening input: No such file or directory
+Error opening input file refs/voice2/video.mp4.
+Error opening input files: No such file or directory
+[in#0 @ 0x5b05ccfedc80] Error opening input: No such file or directory
+Error opening input file refs/voice2/video.mp4.
+Error opening input files: No such file or directory
+Traceback (most recent call last):
+  File "<stdin>", line 4, in <module>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-i', 'refs/voice2/video.mp4', '-f', 'f32le', '-ac', '1', '-ar', '16000', '-']' returned non-zero exit status 254.
