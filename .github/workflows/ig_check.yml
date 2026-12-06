@@ -40,6 +40,20 @@ jobs:
               for t in g.get("target_ids") or []:
                   ids.add(t)
           out["ig_users"] = {i: get(FB, i, fields="id,username,name") for i in ids}
+          out["me_fields"] = get(FB, "me", fields="id,name,business")
+          out["me_businesses"] = get(FB, "me/businesses", fields="id,name")
+          out["me_ig_accounts"] = get(FB, "me/instagram_accounts", fields="id,username")
+          out["me_assigned_ig"] = get(FB, "me/assigned_instagram_accounts")
+          bids = set()
+          for k in ["me_businesses"]:
+              for b in (out[k].get("data") or []) if isinstance(out[k], dict) else []:
+                  bids.add(b["id"])
+          bf = out["me_fields"].get("business") if isinstance(out["me_fields"], dict) else None
+          if isinstance(bf, dict) and bf.get("id"): bids.add(bf["id"])
+          for b in bids:
+              out["biz_" + b] = {e: get(FB, f"{b}/{e}", fields="id,username,name") for e in ["instagram_accounts", "owned_instagram_accounts", "instagram_business_accounts", "client_instagram_accounts"]}
+          for k, v in list(out.items()):
+              pass
           s = json.dumps(out, indent=1)
           s = s.replace(T, "***")
           open("posts/ig_check.json", "w").write(s)
