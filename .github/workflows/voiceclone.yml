@@ -1,0 +1,43 @@
+name: Voice clone test (free, open-source)
+# Push voice/requests/<name>.json: {"source": "voice/source/chirag-a.mp3", "text": "<Hindi line in Devanagari>"}
+# 1) faster-whisper finds clean 8-12 s stretches of the source and picks the best as the reference
+# 2) Chatterbox Multilingual (Resemble AI, MIT licence, Hindi supported) speaks the text in that voice
+# Output: voice/<name>/ref.wav, ref.txt, chatterbox.mp3, heard.txt (speech-to-text of the result), log.txt
+on:
+  push:
+    branches: [main]
+    paths: ["voice/requests/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: voiceclone
+jobs:
+  clone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts faster-whisper soundfile numpy
+      - name: Make voices
+        run: |
+          for f in voice/requests/*.json; do
+            [ -e "$f" ] || continue
+            n=$(basename "$f" .json); d=voice/$n
+            [ -f "$d/chatterbox.mp3" ] && continue
+            mkdir -p $d
+            python3 scripts/voice/clone_test.py "$f" "$d" > $d/log.txt 2>&1 || echo "FAILED" >> $d/log.txt
+            tail -20 $d/log.txt
+          done
+      - name: Commit
+        run: |
+          git config user.name "ucs-voice-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A voice/
+          git diff --cached --quiet && exit 0
+          git commit -m "Voice clone test results"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
