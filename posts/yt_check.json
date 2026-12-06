@@ -1,0 +1,17 @@
+{
+ "have": {
+  "client_id": true,
+  "client_secret": true,
+  "refresh_token": true
+ },
+ "token_scopes": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload",
+ "channels": [
+  {
+   "id": "UCvcxTPpZiYBtJ8UaxTR3VVQ",
+   "title": "Chirag Rathod | Upper Circuit Stocks",
+   "customUrl": "@uppercircuitstockbychirag",
+   "subscribers": "4530",
+   "videos": "188"
+  }
+ ]
+}
