@@ -1,0 +1,79 @@
+name: Post reel (Instagram feed + story + YouTube, free APIs)
+# Push posts/queue/<name>.json:
+# {"video": "videos/x.mp4",            # repo path, already on main
+#  "caption": "...",                   # Instagram caption (or "caption_file": "path.txt")
+#  "ig": true, "story": true, "cover_ms": 10500,
+#  "yt": {"title": "...", "description": "...", "tags": [...], "privacy": "public", "publishAt": null},
+#  "dry_run": false}                   # true: IG uploads but never publishes; YT forced to private
+# Writes posts/done/<name>.json with every link, then removes the queue file.
+on:
+  push:
+    branches: [main]
+    paths: ["posts/queue/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: post
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post everything in the queue
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          mkdir -p posts/done
+          for f in posts/queue/*.json; do
+            [ -e "$f" ] || continue
+            n=$(basename "$f" .json)
+            python3 - "$f" "$n" <<'PY'
+          import json, os, subprocess, sys, tempfile
+          f, n = sys.argv[1], sys.argv[2]
+          job = json.load(open(f, encoding="utf-8"))
+          done_path = f"posts/done/{n}.json"
+          done = json.load(open(done_path)) if os.path.exists(done_path) else {}
+          dry = bool(job.get("dry_run"))
+          repo = os.environ.get("GITHUB_REPOSITORY", "chiragbrathod1988-a11y/ucs-daily-shorts")
+          url = f"https://raw.githubusercontent.com/{repo}/main/{job['video']}"
+          def run(cmd):
+              p = subprocess.run(cmd, capture_output=True, text=True)
+              line = (p.stdout.strip().splitlines() or [""])[-1]
+              try: return json.loads(line)
+              except Exception: return {"ok": False, "error": (p.stdout + p.stderr)[-800:]}
+          cap = job.get("caption")
+          if job.get("caption_file"): cap = open(job["caption_file"], encoding="utf-8").read()
+          tmp = tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8"); tmp.write(cap or ""); tmp.close()
+          # Instagram feed first, then story; never repeat a step that already succeeded
+          if job.get("ig") and not done.get("ig", {}).get("ok"):
+              cmd = ["python3", "scripts/post/ig_post.py", "reel", url, tmp.name]
+              if job.get("cover_ms"): cmd += ["--cover-ms", str(job["cover_ms"])]
+              if dry: cmd.append("--dry-run")
+              done["ig"] = run(cmd)
+          if job.get("story") and not done.get("story", {}).get("ok") and (dry or done.get("ig", {}).get("ok") or not job.get("ig")):
+              cmd = ["python3", "scripts/post/ig_post.py", "story", url] + (["--dry-run"] if dry else [])
+              done["story"] = run(cmd)
+          if job.get("yt") and not done.get("yt", {}).get("ok"):
+              meta = dict(job["yt"])
+              if dry: meta["privacy"] = "private"; meta.pop("publishAt", None)
+              m = tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8"); json.dump(meta, m); m.close()
+              done["yt"] = run(["python3", "scripts/post/yt_upload.py", job["video"], m.name])
+          done["dry_run"] = dry
+          json.dump(done, open(done_path, "w"), indent=1, ensure_ascii=False)
+          print(json.dumps(done, ensure_ascii=False))
+          ok = all(v.get("ok") for k, v in done.items() if isinstance(v, dict))
+          open(os.environ["GITHUB_ENV"], "a").write(f"OK_{n.replace('-', '_')}={'1' if ok else '0'}\n")
+          if ok: os.remove(f)
+          PY
+          done
+      - name: Commit results
+        run: |
+          git config user.name "ucs-post-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A posts/
+          git diff --cached --quiet && exit 0
+          git commit -m "Posted: $(ls posts/done | tail -1)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
