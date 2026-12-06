@@ -52,8 +52,11 @@ jobs:
           if isinstance(bf, dict) and bf.get("id"): bids.add(bf["id"])
           for b in bids:
               out["biz_" + b] = {e: get(FB, f"{b}/{e}", fields="id,username,name") for e in ["instagram_accounts", "owned_instagram_accounts", "instagram_business_accounts", "client_instagram_accounts"]}
-          for k, v in list(out.items()):
-              pass
+          for a in (out["me_assigned_ig"].get("data") or []) if isinstance(out["me_assigned_ig"], dict) else []:
+              i = a["id"]
+              out["ig_" + i] = get(FB, i, fields="id,username,name,followers_count,media_count")
+              out["ig_" + i + "_publish_limit"] = get(FB, f"{i}/content_publishing_limit", fields="config,quota_usage")
+              out["ig_" + i + "_recent"] = get(FB, f"{i}/media", fields="id,media_type,timestamp,permalink", limit=2)
           s = json.dumps(out, indent=1)
           s = s.replace(T, "***")
           open("posts/ig_check.json", "w").write(s)
