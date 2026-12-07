@@ -1,0 +1,12 @@
+saved dash/2026-12-07/evening-raw.json
+{"mode": "evening", "lines": 11, "shots": ["brokers", "sig1", "sig2", "sig3", "sig4"], "meta": {"poolSize": 33, "winners": 3, "slHits": 7, "picks": [{"src": "star", "name": "LTM", "side": "CE", "strike": "4500", "outcome": "TRAIL", "ts": "2026-12-07T04:00:00.100Z"}, {"src": "star", "name": "HCLTECH", "side": "CE", "strike": "1500", "outcome": "T2", "ts": "2026-12-07T05:01:06.093Z"}, {"src": "star", "name": "WIPRO", "side": "CE", "strike": "202.5", "outcome": "T2", "ts": "2026-12-07T05:02:11.148Z"}, {"src": "trap", "name": "FORTIS", "side": "PE", "strike": "860", "outcome": "SL", "ts": "2026-12-07T04:15:00.000Z"}]}}
+ok brokers
+ok sig1
+ok sig2
+ok sig3
+ok sig4
+chart ok sig1 LTM 2026-12-07 77
+chart ok sig2 HCLTECH 2026-12-07 77
+chart ok sig3 WIPRO 2026-12-07 77
+chart ok sig4 FORTIS 2026-12-07 77
+OK 2026-12-07:evening

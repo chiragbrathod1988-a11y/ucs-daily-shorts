@@ -1,0 +1,419 @@
+{
+ "date": "2026-12-07",
+ "slot": "evening",
+ "mode": "evening",
+ "feature": "My Algos",
+ "lines": [
+  {
+   "tag": "hook",
+   "text": "आज AI Dashboard ने क्या पकड़ा? कुछ selected signals देखो।",
+   "en": "What did the AI Dashboard catch today? A few selected signals."
+  },
+  {
+   "tag": "s1a",
+   "text": "LTM Call, पाँच दिन और पाँच घंटे का high break और price बीस SMA के ऊपर।",
+   "en": "LTM 4,500 CE — 5-day & 5-hour high break + price above 20 SMA."
+  },
+  {
+   "tag": "s1b",
+   "text": "Trailing stop से move पकड़ा।",
+   "en": "Move captured with a trailing stop."
+  },
+  {
+   "tag": "s2a",
+   "text": "HCL Technologies Call, पाँच दिन और पाँच घंटे का high break और price बीस SMA के ऊपर।",
+   "en": "HCLTECH 1,500 CE — 5-day & 5-hour high break + price above 20 SMA."
+  },
+  {
+   "tag": "s2b",
+   "text": "Target two तक गया।",
+   "en": "Target 2 hit."
+  },
+  {
+   "tag": "s3a",
+   "text": "Wipro Call, पाँच दिन और पाँच घंटे का high break और price बीस SMA के ऊपर।",
+   "en": "WIPRO 202.5 CE — 5-day & 5-hour high break + price above 20 SMA."
+  },
+  {
+   "tag": "s3b",
+   "text": "Target two तक गया।",
+   "en": "Target 2 hit."
+  },
+  {
+   "tag": "s4a",
+   "text": "Fortis Healthcare Put, पंद्रह minute पे Bull Trap, breakout fail हुआ।",
+   "en": "FORTIS 860 PE — Bull Trap on 15-min — breakout failed."
+  },
+  {
+   "tag": "s4b",
+   "text": "ये वाला स्टॉप लॉस हिट हुआ, इसीलिए स्टॉप लॉस हमेशा ज़रूरी है।",
+   "en": "This one hit SL — that's why SL always matters."
+  },
+  {
+   "tag": "ahead",
+   "text": "Signal आते ही phone पे alert आता है, और एक tap में अपने broker पे order, Fyers, Zerodha या Dhan।",
+   "en": "Instant phone alert the moment a signal appears — one tap to your broker: Fyers, Zerodha or Dhan."
+  },
+  {
+   "tag": "cta",
+   "text": "बाकी traders से आगे रहना है? AI Dashboard का link description में है। Follow करो, Upper Circuit Stocks।",
+   "en": "Want to stay ahead? AI Dashboard link in the description. Follow UpperCircuitStocks!"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "AAJ KE SIGNALS",
+   "sub": "Selected signals · 7 Dec",
+   "chips": [
+    "✅",
+    "✅",
+    "✅",
+    "❌"
+   ],
+   "tags": [
+    "hook"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "LTM",
+   "contract": "LTM 4,500 CE",
+   "time": "09:30",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "163.5",
+   "sl": "195",
+   "tgt": [
+    "193.5",
+    "223.5"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 09:30",
+   "sigTs": "2026-12-07T04:00:00.100Z",
+   "exitTs": "2026-12-07T04:23:01.185Z",
+   "side": "CE",
+   "tags": [
+    "s1a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "LTM",
+   "contract": "LTM 4,500 CE",
+   "time": "09:30",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "163.5",
+   "sl": "195",
+   "tgt": [
+    "193.5",
+    "223.5"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 09:30",
+   "sigTs": "2026-12-07T04:00:00.100Z",
+   "exitTs": "2026-12-07T04:23:01.185Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s1b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "HCLTECH",
+   "contract": "HCLTECH 1,500 CE",
+   "time": "10:31",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "33.2",
+   "sl": "48.25",
+   "tgt": [
+    "42.5",
+    "51.8"
+   ],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · STAR SETUP · 10:31",
+   "sigTs": "2026-12-07T05:01:06.093Z",
+   "exitTs": "2026-12-07T07:18:00.291Z",
+   "side": "CE",
+   "tags": [
+    "s2a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "HCLTECH",
+   "contract": "HCLTECH 1,500 CE",
+   "time": "10:31",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "33.2",
+   "sl": "48.25",
+   "tgt": [
+    "42.5",
+    "51.8"
+   ],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · STAR SETUP · 10:31",
+   "sigTs": "2026-12-07T05:01:06.093Z",
+   "exitTs": "2026-12-07T07:18:00.291Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s2b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "WIPRO",
+   "contract": "WIPRO 202.5 CE",
+   "time": "10:32",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "4.64",
+   "sl": "5.32",
+   "tgt": [
+    "5.21",
+    "5.78"
+   ],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · STAR SETUP · 10:32",
+   "sigTs": "2026-12-07T05:02:11.148Z",
+   "exitTs": "2026-12-07T06:04:06.192Z",
+   "side": "CE",
+   "tags": [
+    "s3a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "WIPRO",
+   "contract": "WIPRO 202.5 CE",
+   "time": "10:32",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "4.64",
+   "sl": "5.32",
+   "tgt": [
+    "5.21",
+    "5.78"
+   ],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · STAR SETUP · 10:32",
+   "sigTs": "2026-12-07T05:02:11.148Z",
+   "exitTs": "2026-12-07T06:04:06.192Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s3b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig4.png",
+   "n": 4,
+   "name": "FORTIS",
+   "contract": "FORTIS 860 PE",
+   "time": "09:45",
+   "logic": "Bull Trap on 15-min — breakout failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "23.85",
+   "sl": "871.45",
+   "tgt": [],
+   "chart": "sig4",
+   "mode": "signal",
+   "title": "SIGNAL 4 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-12-07T04:15:00.000Z",
+   "exitTs": "2026-12-07T08:15:00.000Z",
+   "side": "PE",
+   "tags": [
+    "s4a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig4.png",
+   "n": 4,
+   "name": "FORTIS",
+   "contract": "FORTIS 860 PE",
+   "time": "09:45",
+   "logic": "Bull Trap on 15-min — breakout failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "23.85",
+   "sl": "871.45",
+   "tgt": [],
+   "chart": "sig4",
+   "mode": "signal",
+   "title": "SIGNAL 4 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-12-07T04:15:00.000Z",
+   "exitTs": "2026-12-07T08:15:00.000Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s4b"
+   ]
+  },
+  {
+   "kind": "ahead",
+   "shot": "brokers.png",
+   "clip": "21.mp4",
+   "clipStart": 8,
+   "tags": [
+    "ahead"
+   ]
+  },
+  {
+   "kind": "cta",
+   "tags": [
+    "cta"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "name": "brokers",
+   "url": "https://app.uppercircuitstocks.com/home.html",
+   "kind": "match",
+   "match": [
+    "TRADE FROM SIGNAL CARDS"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig1",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "LTM 4,500 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig2",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "HCLTECH 1,500 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig3",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "WIPRO 202.5 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig4",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=trap",
+   "kind": "card",
+   "match": [
+    "FORTIS 860 PE"
+   ],
+   "clip": null
+  }
+ ],
+ "charts": [
+  {
+   "key": "sig1",
+   "symbol": "LTM",
+   "when": "day"
+  },
+  {
+   "key": "sig2",
+   "symbol": "HCLTECH",
+   "when": "day"
+  },
+  {
+   "key": "sig3",
+   "symbol": "WIPRO",
+   "when": "day"
+  },
+  {
+   "key": "sig4",
+   "symbol": "FORTIS",
+   "when": "day"
+  }
+ ],
+ "meta": {
+  "poolSize": 33,
+  "winners": 3,
+  "slHits": 7,
+  "picks": [
+   {
+    "src": "star",
+    "name": "LTM",
+    "side": "CE",
+    "strike": "4500",
+    "outcome": "TRAIL",
+    "ts": "2026-12-07T04:00:00.100Z"
+   },
+   {
+    "src": "star",
+    "name": "HCLTECH",
+    "side": "CE",
+    "strike": "1500",
+    "outcome": "T2",
+    "ts": "2026-12-07T05:01:06.093Z"
+   },
+   {
+    "src": "star",
+    "name": "WIPRO",
+    "side": "CE",
+    "strike": "202.5",
+    "outcome": "T2",
+    "ts": "2026-12-07T05:02:11.148Z"
+   },
+   {
+    "src": "trap",
+    "name": "FORTIS",
+    "side": "PE",
+    "strike": "860",
+    "outcome": "SL",
+    "ts": "2026-12-07T04:15:00.000Z"
+   }
+  ]
+ }
+}
