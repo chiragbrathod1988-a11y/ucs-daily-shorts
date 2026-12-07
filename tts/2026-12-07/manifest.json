@@ -1,0 +1,55 @@
+{
+ "voice": "hi-IN-SwaraNeural",
+ "rate": "+4%",
+ "pitch": "-2Hz",
+ "lines": [
+  {
+   "tag": "intro",
+   "text": "Hello traders! seven December के Nifty levels, चलो देखते हैं।"
+  },
+  {
+   "tag": "prev",
+   "text": "लास्ट सेशन में Nifty fifty points ऊपर, twenty five thousand six hundred ninety nine पे close हुआ।"
+  },
+  {
+   "tag": "pivot",
+   "text": "आज का pivot है, twenty five thousand six hundred fifty three।"
+  },
+  {
+   "tag": "r1",
+   "text": "ऊपर first resistance है, twenty five thousand eight hundred forty nine,"
+  },
+  {
+   "tag": "r2",
+   "text": "उसके बाद, twenty five thousand nine hundred ninety eight।"
+  },
+  {
+   "tag": "s1",
+   "text": "नीचे first support, twenty five thousand five hundred three,"
+  },
+  {
+   "tag": "s2",
+   "text": "और फिर, twenty five thousand three hundred seven।"
+  },
+  {
+   "tag": "bull",
+   "text": "अगर Nifty twenty five thousand six hundred seventy six के ऊपर hold करता है, तो twenty five thousand eight hundred forty nine test हो सकता है।"
+  },
+  {
+   "tag": "bear",
+   "text": "लेकिन अगर twenty five thousand six hundred fifty three के नीचे फिसला, तो twenty five thousand five hundred three तक pressure आ सकता है।"
+  },
+  {
+   "tag": "dash",
+   "text": "और हाँ, Upper Circuit Stocks के AI Dashboard पे मिलेंगे, Stock Screeners, Heat Map, Nifty Overview, और detailed Stock Research।"
+  },
+  {
+   "tag": "dash2",
+   "text": "Link description में है, एक बार ज़रूर check करो।"
+  },
+  {
+   "tag": "cta",
+   "text": "Levels save कर लो, और रोज़ सुबह के लिए follow करो, Upper Circuit Stocks।"
+  }
+ ]
+}
