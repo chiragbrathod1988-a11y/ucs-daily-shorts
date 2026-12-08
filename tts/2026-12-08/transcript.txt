@@ -1,0 +1,36 @@
+intro
+  script: Hello traders! eight December के Nifty levels, चलो देखते हैं।
+  heard:  HALLO TRADIERS 8th December के Nifty levels, चलो देखते हैं
+prev
+  script: कल Nifty two hundred twenty two points ऊपर, twenty five thousand nine hundred twenty one पे close हुआ।
+  heard:  कल निख्ती थु रव्टी तु पूईन सुपर, 25,921 पे क्लोज हूँ.
+pivot
+  script: आज का pivot है, twenty five thousand eight hundred forty।
+  heard:  आज का पाई वोट है, 25,840
+r1
+  script: ऊपर first resistance है, twenty six thousand three,
+  heard:  उपर फर्स्ट रजिस्टन्स है, 26003
+r2
+  script: उसके बाद, twenty six thousand eighty four।
+  heard:  उसके बाद 26,084
+s1
+  script: नीचे first support, twenty five thousand seven hundred fifty eight,
+  heard:  नीचे फिर्स सबोट, 25,758
+s2
+  script: और फिर, twenty five thousand five hundred ninety six।
+  heard:  और पेर, 25,596
+bull
+  script: अगर Nifty twenty five thousand eight hundred eighty के ऊपर hold करता है, तो twenty six thousand three test हो सकता है।
+  heard:  अगर Nifty 25,880 के उपर होल करता है, तो 26,003 तेस्त हो सकता है
+bear
+  script: लेकिन अगर twenty five thousand eight hundred forty के नीचे फिसला, तो twenty five thousand seven hundred fifty eight तक pressure आ सकता है।
+  heard:  लेकिन अगर 25,840 के नीचे फिस्ला, तो 25,758 तक प्रेशा आँसकता है.
+dash
+  script: और हाँ, Upper Circuit Stocks के AI Dashboard पे मिलेंगे, Stock Screeners, Heat Map, Nifty Overview, और detailed Stock Research।
+  heard:  और हा, अपर सृकित स्टोक्स केईइईई दच्चबोत पे मिलेंगे, स्टोक्स्क्रीनाख, हीट मेप, निट दी अवर्व्यू, और देख्टेल स्टोगर जलत्च्च्च्च्rez.
+dash2
+  script: Link description में है, एक बार ज़रूर check करो।
+  heard:  लिंक दिस्क्र्ट्शन में है, एक बार ज़ोर चेक करो.
+cta
+  script: Levels save कर लो, और रोज़ सुबह के लिए follow करो, Upper Circuit Stocks।
+  heard:  लेवल सेव कर लो, और रो सुभा के लिए फोलो करो, अपर सर्किट स्टोक्स.
