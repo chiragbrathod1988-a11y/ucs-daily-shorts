@@ -1,0 +1,412 @@
+{
+ "date": "2026-12-08",
+ "slot": "evening",
+ "mode": "evening",
+ "feature": "Charts",
+ "lines": [
+  {
+   "tag": "hook",
+   "text": "आज AI Dashboard ने क्या पकड़ा? कुछ selected signals देखो।",
+   "en": "What did the AI Dashboard catch today? A few selected signals."
+  },
+  {
+   "tag": "s1a",
+   "text": "SRF Call, पाँच दिन और पाँच घंटे का high break और price बीस SMA के ऊपर।",
+   "en": "SRF 2,700 CE — 5-day & 5-hour high break + price above 20 SMA."
+  },
+  {
+   "tag": "s1b",
+   "text": "Target two तक गया।",
+   "en": "Target 2 hit."
+  },
+  {
+   "tag": "s2a",
+   "text": "Adani Enterprises Put, पंद्रह minute पे Bull Trap, breakout fail हुआ।",
+   "en": "ADANIENT 2,600 PE — Bull Trap on 15-min — breakout failed."
+  },
+  {
+   "tag": "s2b",
+   "text": "Trailing stop से move पकड़ा।",
+   "en": "Move captured with a trailing stop."
+  },
+  {
+   "tag": "s3a",
+   "text": "Adani Power Put, पाँच दिन और पाँच घंटे का low break और price बीस SMA के नीचे।",
+   "en": "ADANIPOWER 185 PE — 5-day & 5-hour low break + price below 20 SMA."
+  },
+  {
+   "tag": "s3b",
+   "text": "Trailing stop से move पकड़ा।",
+   "en": "Move captured with a trailing stop."
+  },
+  {
+   "tag": "s4a",
+   "text": "GAIL (India) Put, एक घंटे पे Bull Trap, breakout fail हुआ।",
+   "en": "GAIL 195 PE — Bull Trap on 1-hour — breakout failed."
+  },
+  {
+   "tag": "s4b",
+   "text": "ये वाला स्टॉप लॉस हिट हुआ, इसीलिए स्टॉप लॉस हमेशा ज़रूरी है।",
+   "en": "This one hit SL — that's why SL always matters."
+  },
+  {
+   "tag": "ahead",
+   "text": "Signal आते ही phone पे alert आता है, और एक tap में अपने broker पे order, Fyers, Zerodha या Dhan।",
+   "en": "Instant phone alert the moment a signal appears — one tap to your broker: Fyers, Zerodha or Dhan."
+  },
+  {
+   "tag": "cta",
+   "text": "बाकी traders से आगे रहना है? AI Dashboard का link description में है। Follow करो, Upper Circuit Stocks।",
+   "en": "Want to stay ahead? AI Dashboard link in the description. Follow UpperCircuitStocks!"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "AAJ KE SIGNALS",
+   "sub": "Selected signals · 8 Dec",
+   "chips": [
+    "✅",
+    "✅",
+    "✅",
+    "❌"
+   ],
+   "tags": [
+    "hook"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "SRF",
+   "contract": "SRF 2,700 CE",
+   "time": "09:30",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "77.7",
+   "sl": "116",
+   "tgt": [
+    "100.2",
+    "122.7"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 09:30",
+   "sigTs": "2026-12-08T04:00:03.201Z",
+   "exitTs": "2026-12-08T05:34:05.370Z",
+   "side": "CE",
+   "tags": [
+    "s1a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "SRF",
+   "contract": "SRF 2,700 CE",
+   "time": "09:30",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "77.7",
+   "sl": "116",
+   "tgt": [
+    "100.2",
+    "122.7"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 09:30",
+   "sigTs": "2026-12-08T04:00:03.201Z",
+   "exitTs": "2026-12-08T05:34:05.370Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s1b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "ADANIENT",
+   "contract": "ADANIENT 2,600 PE",
+   "time": "09:45",
+   "logic": "Bull Trap on 15-min — breakout failed",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Intraday Trap",
+   "entry": "72.5",
+   "sl": "2630.4",
+   "tgt": [],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-12-08T04:15:00.000Z",
+   "exitTs": "2026-12-08T05:15:00.000Z",
+   "side": "PE",
+   "tags": [
+    "s2a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "ADANIENT",
+   "contract": "ADANIENT 2,600 PE",
+   "time": "09:45",
+   "logic": "Bull Trap on 15-min — breakout failed",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Intraday Trap",
+   "entry": "72.5",
+   "sl": "2630.4",
+   "tgt": [],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-12-08T04:15:00.000Z",
+   "exitTs": "2026-12-08T05:15:00.000Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s2b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "ADANIPOWER",
+   "contract": "ADANIPOWER 185 PE",
+   "time": "10:50",
+   "logic": "5-day & 5-hour low break + price below 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "6.19",
+   "sl": "7.57",
+   "tgt": [
+    "7.32",
+    "8.45"
+   ],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · STAR SETUP · 10:50",
+   "sigTs": "2026-12-08T05:20:07.108Z",
+   "exitTs": "2026-12-08T06:13:01.253Z",
+   "side": "PE",
+   "tags": [
+    "s3a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "ADANIPOWER",
+   "contract": "ADANIPOWER 185 PE",
+   "time": "10:50",
+   "logic": "5-day & 5-hour low break + price below 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "6.19",
+   "sl": "7.57",
+   "tgt": [
+    "7.32",
+    "8.45"
+   ],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · STAR SETUP · 10:50",
+   "sigTs": "2026-12-08T05:20:07.108Z",
+   "exitTs": "2026-12-08T06:13:01.253Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s3b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig4.png",
+   "n": 4,
+   "name": "GAIL",
+   "contract": "GAIL 195 PE",
+   "time": "11:15",
+   "logic": "Bull Trap on 1-hour — breakout failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "3.33",
+   "sl": "198.45",
+   "tgt": [],
+   "chart": "sig4",
+   "mode": "signal",
+   "title": "SIGNAL 4 · INTRADAY TRAP · 11:15",
+   "sigTs": "2026-12-08T05:45:00.000Z",
+   "exitTs": "2026-12-08T07:45:00.000Z",
+   "side": "PE",
+   "tags": [
+    "s4a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig4.png",
+   "n": 4,
+   "name": "GAIL",
+   "contract": "GAIL 195 PE",
+   "time": "11:15",
+   "logic": "Bull Trap on 1-hour — breakout failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "3.33",
+   "sl": "198.45",
+   "tgt": [],
+   "chart": "sig4",
+   "mode": "signal",
+   "title": "SIGNAL 4 · INTRADAY TRAP · 11:15",
+   "sigTs": "2026-12-08T05:45:00.000Z",
+   "exitTs": "2026-12-08T07:45:00.000Z",
+   "side": "PE",
+   "phase": "result",
+   "tags": [
+    "s4b"
+   ]
+  },
+  {
+   "kind": "ahead",
+   "shot": "brokers.png",
+   "clip": "21.mp4",
+   "clipStart": 8,
+   "tags": [
+    "ahead"
+   ]
+  },
+  {
+   "kind": "cta",
+   "tags": [
+    "cta"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "name": "brokers",
+   "url": "https://app.uppercircuitstocks.com/home.html",
+   "kind": "match",
+   "match": [
+    "TRADE FROM SIGNAL CARDS"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig1",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "SRF 2,700 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig2",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=trap",
+   "kind": "card",
+   "match": [
+    "ADANIENT 2,600 PE"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig3",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "ADANIPOWER 185 PE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig4",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=trap",
+   "kind": "card",
+   "match": [
+    "GAIL 195 PE"
+   ],
+   "clip": null
+  }
+ ],
+ "charts": [
+  {
+   "key": "sig1",
+   "symbol": "SRF",
+   "when": "day"
+  },
+  {
+   "key": "sig2",
+   "symbol": "ADANIENT",
+   "when": "day"
+  },
+  {
+   "key": "sig3",
+   "symbol": "ADANIPOWER",
+   "when": "day"
+  },
+  {
+   "key": "sig4",
+   "symbol": "GAIL",
+   "when": "day"
+  }
+ ],
+ "meta": {
+  "poolSize": 44,
+  "winners": 3,
+  "slHits": 7,
+  "picks": [
+   {
+    "src": "star",
+    "name": "SRF",
+    "side": "CE",
+    "strike": "2700",
+    "outcome": "T2",
+    "ts": "2026-12-08T04:00:03.201Z"
+   },
+   {
+    "src": "trap",
+    "name": "ADANIENT",
+    "side": "PE",
+    "strike": "2600",
+    "outcome": "TRAIL",
+    "ts": "2026-12-08T04:15:00.000Z"
+   },
+   {
+    "src": "star",
+    "name": "ADANIPOWER",
+    "side": "PE",
+    "strike": "185",
+    "outcome": "TRAIL",
+    "ts": "2026-12-08T05:20:07.108Z"
+   },
+   {
+    "src": "trap",
+    "name": "GAIL",
+    "side": "PE",
+    "strike": "195",
+    "outcome": "SL",
+    "ts": "2026-12-08T05:45:00.000Z"
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+saved dash/2026-12-08/evening-raw.json
+{"mode": "evening", "lines": 11, "shots": ["brokers", "sig1", "sig2", "sig3", "sig4"], "meta": {"poolSize": 44, "winners": 3, "slHits": 7, "picks": [{"src": "star", "name": "SRF", "side": "CE", "strike": "2700", "outcome": "T2", "ts": "2026-12-08T04:00:03.201Z"}, {"src": "trap", "name": "ADANIENT", "side": "PE", "strike": "2600", "outcome": "TRAIL", "ts": "2026-12-08T04:15:00.000Z"}, {"src": "star", "name": "ADANIPOWER", "side": "PE", "strike": "185", "outcome": "TRAIL", "ts": "2026-12-08T05:20:07.108Z"}, {"src": "trap", "name": "GAIL", "side": "PE", "strike": "195", "outcome": "SL", "ts": "2026-12-08T05:45:00.000Z"}]}}
+ok brokers
+ok sig1
+ok sig2
+ok sig3
+miss sig4 Error: not found: GAIL 195 PE
+chart ok sig1 SRF 2026-12-08 77
+chart ok sig2 ADANIENT 2026-12-08 77
+chart ok sig3 ADANIPOWER 2026-12-08 77
+chart ok sig4 GAIL 2026-12-08 77
+OK 2026-12-08:evening
