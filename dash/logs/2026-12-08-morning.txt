@@ -1,0 +1,7 @@
+saved dash/2026-12-08/morning-raw.json
+{"mode": "morning", "lines": 8, "shots": ["snapshot", "heatmap", "feature"], "meta": {"nifty": {"ltp": 0, "chp": 0, "ch": 0}, "bankNifty": {"ltp": 0, "chp": 0, "ch": 0}, "vix": {"ltp": 0, "chp": 0}, "breadth": {"advancing": 1036, "declining": 1144, "mood_label": "Bearish"}, "strong": ["Information Technology", "4.26"], "weak": ["Communication Services", "-0.20"], "feature": "Commodities Scanner", "marketDate": "2026-12-07"}}
+ok snapshot
+ok heatmap
+ok feature
+chart miss nifty NIFTYFUT
+OK 2026-12-08:morning
