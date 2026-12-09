@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-09",
+ "slot": "evening",
+ "mode": "evening",
+ "feature": "Market Dashboard",
+ "lines": [
+  {
+   "tag": "hook",
+   "text": "आज AI Dashboard ने क्या पकड़ा? कुछ selected signals देखो।",
+   "en": "What did the AI Dashboard catch today? A few selected signals."
+  },
+  {
+   "tag": "s1a",
+   "text": "KPIT Technologies Call, पाँच दिन और पाँच घंटे का high break और price बीस SMA के ऊपर।",
+   "en": "KPITTECH 570 CE — 5-day & 5-hour high break + price above 20 SMA."
+  },
+  {
+   "tag": "s1b",
+   "text": "Target two तक गया।",
+   "en": "Target 2 hit."
+  },
+  {
+   "tag": "s2a",
+   "text": "Motilal Oswal Financial Services Call, पाँच दिन और पाँच घंटे का high break और price बीस SMA के ऊपर।",
+   "en": "MOTILALOFS 1,280 CE — 5-day & 5-hour high break + price above 20 SMA."
+  },
+  {
+   "tag": "s2b",
+   "text": "Trailing stop से move पकड़ा।",
+   "en": "Move captured with a trailing stop."
+  },
+  {
+   "tag": "s3a",
+   "text": "Havells India Call, पंद्रह minute पे Bear Trap, breakdown fail हुआ।",
+   "en": "HAVELLS 1,120 CE — Bear Trap on 15-min — breakdown failed."
+  },
+  {
+   "tag": "s3b",
+   "text": "ये वाला स्टॉप लॉस हिट हुआ, इसीलिए स्टॉप लॉस हमेशा ज़रूरी है।",
+   "en": "This one hit SL — that's why SL always matters."
+  },
+  {
+   "tag": "ahead",
+   "text": "Signal आते ही phone पे alert आता है, और एक tap में अपने broker पे order, Fyers, Zerodha या Dhan।",
+   "en": "Instant phone alert the moment a signal appears — one tap to your broker: Fyers, Zerodha or Dhan."
+  },
+  {
+   "tag": "cta",
+   "text": "बाकी traders से आगे रहना है? AI Dashboard का link description में है। Follow करो, Upper Circuit Stocks।",
+   "en": "Want to stay ahead? AI Dashboard link in the description. Follow UpperCircuitStocks!"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "title": "AAJ KE SIGNALS",
+   "sub": "Selected signals · 9 Dec",
+   "chips": [
+    "✅",
+    "✅",
+    "❌"
+   ],
+   "tags": [
+    "hook"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "KPITTECH",
+   "contract": "KPITTECH 570 CE",
+   "time": "10:50",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "23.5",
+   "sl": "34.46",
+   "tgt": [
+    "28.66",
+    "33.82"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 10:50",
+   "sigTs": "2026-12-09T05:20:01.086Z",
+   "exitTs": "2026-12-09T07:12:04.322Z",
+   "side": "CE",
+   "tags": [
+    "s1a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig1.png",
+   "n": 1,
+   "name": "KPITTECH",
+   "contract": "KPITTECH 570 CE",
+   "time": "10:50",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TARGET 2 HIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "23.5",
+   "sl": "34.46",
+   "tgt": [
+    "28.66",
+    "33.82"
+   ],
+   "chart": "sig1",
+   "mode": "signal",
+   "title": "SIGNAL 1 · STAR SETUP · 10:50",
+   "sigTs": "2026-12-09T05:20:01.086Z",
+   "exitTs": "2026-12-09T07:12:04.322Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s1b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "MOTILALOFS",
+   "contract": "MOTILALOFS 1,280 CE",
+   "time": "12:35",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "42.9",
+   "sl": "50.41",
+   "tgt": [
+    "48.06",
+    "53.22"
+   ],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · STAR SETUP · 12:35",
+   "sigTs": "2026-12-09T07:05:02.203Z",
+   "exitTs": "2026-12-09T07:48:01.217Z",
+   "side": "CE",
+   "tags": [
+    "s2a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig2.png",
+   "n": 2,
+   "name": "MOTILALOFS",
+   "contract": "MOTILALOFS 1,280 CE",
+   "time": "12:35",
+   "logic": "5-day & 5-hour high break + price above 20 SMA",
+   "label": "TRAILING EXIT ✅",
+   "win": true,
+   "scanner": "Star Setup",
+   "entry": "42.9",
+   "sl": "50.41",
+   "tgt": [
+    "48.06",
+    "53.22"
+   ],
+   "chart": "sig2",
+   "mode": "signal",
+   "title": "SIGNAL 2 · STAR SETUP · 12:35",
+   "sigTs": "2026-12-09T07:05:02.203Z",
+   "exitTs": "2026-12-09T07:48:01.217Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s2b"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "HAVELLS",
+   "contract": "HAVELLS 1,120 CE",
+   "time": "09:45",
+   "logic": "Bear Trap on 15-min — breakdown failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "34.2",
+   "sl": "1113",
+   "tgt": [],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-12-09T04:15:00.000Z",
+   "exitTs": "2026-12-09T05:00:00.000Z",
+   "side": "CE",
+   "tags": [
+    "s3a"
+   ]
+  },
+  {
+   "kind": "chart",
+   "shot": "sig3.png",
+   "n": 3,
+   "name": "HAVELLS",
+   "contract": "HAVELLS 1,120 CE",
+   "time": "09:45",
+   "logic": "Bear Trap on 15-min — breakdown failed",
+   "label": "SL HIT ❌",
+   "win": false,
+   "scanner": "Intraday Trap",
+   "entry": "34.2",
+   "sl": "1113",
+   "tgt": [],
+   "chart": "sig3",
+   "mode": "signal",
+   "title": "SIGNAL 3 · INTRADAY TRAP · 09:45",
+   "sigTs": "2026-12-09T04:15:00.000Z",
+   "exitTs": "2026-12-09T05:00:00.000Z",
+   "side": "CE",
+   "phase": "result",
+   "tags": [
+    "s3b"
+   ]
+  },
+  {
+   "kind": "ahead",
+   "shot": "brokers.png",
+   "clip": "21.mp4",
+   "clipStart": 8,
+   "tags": [
+    "ahead"
+   ]
+  },
+  {
+   "kind": "cta",
+   "tags": [
+    "cta"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "name": "brokers",
+   "url": "https://app.uppercircuitstocks.com/home.html",
+   "kind": "match",
+   "match": [
+    "TRADE FROM SIGNAL CARDS"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig1",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "KPITTECH 570 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig2",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=star",
+   "kind": "card",
+   "match": [
+    "MOTILALOFS 1,280 CE",
+    "ENTRY"
+   ],
+   "clip": null
+  },
+  {
+   "name": "sig3",
+   "url": "https://app.uppercircuitstocks.com/research.html?page=trap",
+   "kind": "card",
+   "match": [
+    "HAVELLS 1,120 CE"
+   ],
+   "clip": null
+  }
+ ],
+ "charts": [
+  {
+   "key": "sig1",
+   "symbol": "KPITTECH",
+   "when": "day"
+  },
+  {
+   "key": "sig2",
+   "symbol": "MOTILALOFS",
+   "when": "day"
+  },
+  {
+   "key": "sig3",
+   "symbol": "HAVELLS",
+   "when": "day"
+  }
+ ],
+ "meta": {
+  "poolSize": 46,
+  "winners": 2,
+  "slHits": 5,
+  "picks": [
+   {
+    "src": "star",
+    "name": "KPITTECH",
+    "side": "CE",
+    "strike": "570",
+    "outcome": "T2",
+    "ts": "2026-12-09T05:20:01.086Z"
+   },
+   {
+    "src": "star",
+    "name": "MOTILALOFS",
+    "side": "CE",
+    "strike": "1280",
+    "outcome": "TRAIL",
+    "ts": "2026-12-09T07:05:02.203Z"
+   },
+   {
+    "src": "trap",
+    "name": "HAVELLS",
+    "side": "CE",
+    "strike": "1120",
+    "outcome": "SL",
+    "ts": "2026-12-09T04:15:00.000Z"
+   }
+  ]
+ }
+}
