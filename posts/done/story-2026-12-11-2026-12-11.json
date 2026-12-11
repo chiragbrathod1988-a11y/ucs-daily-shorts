@@ -1,0 +1,7 @@
+{
+ "story": {
+  "ok": false,
+  "error": "{\"ok\": false, \"step\": \"17841472425877644/media_publish\", \"http\": 400, \"error\": \"{\\\"error\\\":{\\\"message\\\":\\\"Fatal\\\",\\\"code\\\":-1,\\\"type\\\":\\\"OAuthException\\\",\\\"error_subcode\\\":2207032,\\\"is_transient\\\":false,\\\"error_user_msg\\\":\\\"Failed to create media. Please try to re-create media\\\",\\\"error_user_title\\\":\\\"Cannot create media\\\",\\\"fbtrace_id\\\":\\\"AkeLUFhQ_uIM23lrV16jU5i\\\"}}\"}\n"
+ },
+ "dry_run": false
+}
