@@ -1,0 +1,10 @@
+saved dash/2026-12-11/evening-raw.json
+{"mode": "evening", "lines": 9, "shots": ["brokers", "sig1", "sig2", "sig3"], "meta": {"poolSize": 26, "winners": 2, "slHits": 5, "picks": [{"src": "star", "name": "PIIND", "side": "PE", "strike": "1540", "outcome": "T2", "ts": "2026-12-11T05:04:05.155Z"}, {"src": "index", "name": "FINNIFTY", "side": "CE", "strike": "28500", "outcome": "T2", "ts": "2026-12-11T05:15:07.178Z"}, {"src": "trap", "name": "RADICO", "side": "CE", "strike": "4700", "outcome": "SL", "ts": "2026-12-11T04:15:00.000Z"}]}}
+ok brokers
+ok sig1
+ok sig2
+ok sig3
+chart ok sig1 PIIND 2026-12-11 77
+chart ok sig2 FINNIFTY26DECFUT 2026-12-11 78
+chart ok sig3 RADICO 2026-12-11 77
+OK 2026-12-11:evening
