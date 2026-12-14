@@ -1,0 +1,73 @@
+// Real Chart Terminal screenshots + panel text (GitHub Actions; needs UCS_DASH_TOKEN).
+// Usage: node shots.mjs term/requests/<D>.json  ->  term/<D>/*.png + term/<D>/features.json
+// Request: {"date":"D", "tools":["Indicators","Replay",...] (optional), "symbol":"NIFTY" (optional)}
+import fs from "fs";
+import path from "path";
+import { chromium } from "playwright";
+
+const req = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
+const D = req.date;
+const dir = `term/${D}`;
+fs.mkdirSync(dir, { recursive: true });
+const T = process.env.UCS_DASH_TOKEN;
+const URL = "https://app.uppercircuitstocks.com/chart-terminal.html" + (req.symbol ? `?symbol=${encodeURIComponent(req.symbol)}` : "");
+const TOOLS = req.tools || ["Candles", "Indicators", "Patterns", "Compare", "Replay", "Copilot", "Screener", "Calendar", "Alerts"];
+const out = { date: D, url: URL, views: {}, tools: {}, chart_types: [], body_text: "" };
+
+const browser = await chromium.launch();
+async function session(name, viewport, mobile) {
+  const ctx = await browser.newContext({
+    viewport, deviceScaleFactor: mobile ? 1080 / viewport.width : 1.5, isMobile: mobile, hasTouch: mobile,
+    userAgent: mobile ? "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36" : undefined,
+  });
+  await ctx.addInitScript((tok) => { try { localStorage.setItem("pt_token", tok); localStorage.setItem("push_asked", "1"); } catch (e) {} }, T);
+  const page = await ctx.newPage();
+  await page.goto(URL, { waitUntil: "networkidle", timeout: 60000 }).catch(() => {});
+  await page.waitForTimeout(8000);
+  await page.addStyleTag({ content: "[class*=telegram i],[class*=tg-float i],.uc-help,#uc-help{display:none!important}" }).catch(() => {});
+  return { ctx, page };
+}
+
+async function clickText(page, label) {
+  const cands = page.locator(`button:has-text("${label}"), [role=button]:has-text("${label}"), a:has-text("${label}"), div:text-is("${label}"), span:text-is("${label}")`);
+  const n = await cands.count();
+  for (let i = 0; i < n; i++) {
+    const el = cands.nth(i);
+    if (await el.isVisible().catch(() => false)) { await el.click({ timeout: 4000 }).catch(() => {}); return true; }
+  }
+  return false;
+}
+
+// ---- desktop: the main view, then each tool opened in turn
+{
+  const { ctx, page } = await session("desktop", { width: 1440, height: 900 }, false);
+  out.final_url = page.url();
+  out.body_text = (await page.evaluate(() => document.body.innerText)).slice(0, 6000);
+  await page.screenshot({ path: `${dir}/desktop-main.png` });
+  out.views["desktop-main"] = "ok";
+  for (const t of TOOLS) {
+    const before = await page.evaluate(() => document.body.innerText);
+    const ok = await clickText(page, t);
+    await page.waitForTimeout(2500);
+    const after = await page.evaluate(() => document.body.innerText);
+    const key = t.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    if (!ok) { out.tools[t] = { clicked: false }; continue; }
+    await page.screenshot({ path: `${dir}/tool-${key}.png` });
+    // new text that appeared = the panel's contents
+    const added = after.split("\n").filter((l) => l.trim() && !before.includes(l)).slice(0, 300).join("\n");
+    out.tools[t] = { clicked: true, shot: `tool-${key}.png`, panel_text: added.slice(0, 4000) };
+    await page.keyboard.press("Escape").catch(() => {});
+    await page.waitForTimeout(800);
+  }
+  await ctx.close();
+}
+// ---- phone layout for the reel
+{
+  const { ctx, page } = await session("mobile", { width: 390, height: 844 }, true);
+  await page.screenshot({ path: `${dir}/mobile-main.png` });
+  out.views["mobile-main"] = "ok";
+  await ctx.close();
+}
+fs.writeFileSync(`${dir}/features.json`, JSON.stringify(out, null, 1));
+await browser.close();
+console.log("done", Object.keys(out.tools).length, "tools");

@@ -1,0 +1,43 @@
+name: Chart Terminal screenshots (real terminal, logged in)
+# Push term/requests/<D>.json ({"date":"D"} plus optional "tools", "symbol"). Produces term/<D>/*.png + features.json, log term/logs/<D>.txt
+on:
+  push:
+    branches: [main]
+    paths: ["term/requests/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: term
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Tools
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm i -s playwright@1.48.2 && npx playwright install --with-deps chromium >/dev/null
+      - name: Screenshots
+        env:
+          UCS_DASH_TOKEN: ${{ secrets.UCS_DASH_TOKEN }}
+        run: |
+          mkdir -p term/logs
+          cp scripts/term/shots.mjs /tmp/pw/
+          for f in term/requests/*.json; do
+            D=$(python3 -c "import json;print(json.load(open('$f'))['date'])")
+            [ -f term/$D/features.json ] && continue
+            ( set -e; [ -n "$UCS_DASH_TOKEN" ] || { echo "UCS_DASH_TOKEN secret is not set"; exit 1; }
+              cd /tmp/pw && node shots.mjs $GITHUB_WORKSPACE/$f ) > term/logs/$D.txt 2>&1 && echo "OK $D" >> term/logs/$D.txt || echo "FAILED $D" >> term/logs/$D.txt
+            # shots.mjs writes term/<D> relative to its cwd
+            [ -d /tmp/pw/term/$D ] && mkdir -p term && cp -r /tmp/pw/term/$D term/ || true
+            tail -3 term/logs/$D.txt
+          done
+      - name: Commit
+        run: |
+          git config user.name "ucs-term-bot"; git config user.email "actions@users.noreply.github.com"
+          git add term/
+          git diff --cached --quiet && exit 0
+          git commit -m "Chart Terminal screenshots"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
