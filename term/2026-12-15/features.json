@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-15",
+ "url": "https://app.uppercircuitstocks.com/chart-terminal.html?symbol=NIFTY",
+ "views": {
+  "desktop-main": "ok",
+  "mobile-main": "ok"
+ },
+ "tools": {
+  "Replay": {
+   "clicked": true,
+   "shot": "tool-replay.png",
+   "panel_text": "Bar replay: click the candle where the replay should start. Esc cancels."
+  },
+  "Indicators": {
+   "clicked": true,
+   "shot": "tool-indicators.png",
+   "panel_text": "×\nMOVING AVERAGES\nSimple Moving Average\nSMA · on the price chart\nExponential Moving Average\nEMA · on the price chart\nWeighted Moving Average\nWMA · on the price chart\nHull Moving Average\nHMA · on the price chart\nDouble Exponential MA\nDEMA · on the price chart\nTriple Exponential MA\nTEMA · on the price chart\nVolume Weighted Moving Average\nVWMA · on the price chart\nSmoothed Moving Average (RMA)\nSMMA · on the price chart\nLeast Squares Moving Average\nLSMA · on the price chart\nKaufman Adaptive Moving Average\nKAMA · on the price chart\nMcGinley Dynamic\nMcGinley · on the price chart\nArnaud Legoux Moving Average\nALMA · on the price chart\nTriangular Moving Average\nTMA · on the price chart\nZero Lag EMA\nZLEMA · on the price chart\nTillson T3\nT3 · on the price chart\nVariable Index Dynamic Average\nVIDYA · on the price chart\nRolling VWAP\nRVWAP · on the price chart\nGuppy Multiple Moving Average\nEMA · on the price chart\nMA Cross (fast and slow SMA)\nMA Cross · on the price chart\nEMA Cross (fast and slow EMA)\nEMA Cross · on the price chart\nElastic Volume Weighted MA\nEVWMA · on the price chart\nSine Weighted Moving Average\nSINEWMA · on the price chart\nTime Series Forecast\nTSF · on the price chart\nFractal Adaptive Moving Average\nFRAMA · on the price chart\nMoving Average Ribbon\nSMA · on the price chart\nEhlers Super Smoother\nSSMOOTH · on the price chart\nZero Lag Least Squares MA\nZLSMA · on the price chart\nEhlers Instantaneous Trendline\nInstant Trendline · on the price chart\nLaguerre Filter\nLAGF · on the price chart\nPi Cycle (111-day average against twice the 350-day average)\nPi Cycle · on the price chart\nGolden Ratio Multiplier (350-day average x 1.6, 2, 3, 5)\nGolden Ratio · on the price chart\nEMA Cloud (two EMAs with the gap shaded green or red)\nEMA Cloud · on the price chart\nKalman Filter (smooth line that adapts quickly to real moves)\nKalman · on the price chart\nBANDS AND CHANNELS\nBollinger Bands\nBB · on the price chart\nKeltner Channels\nKC · on the price chart\nDonchian Channels\nDC · on the price chart\nEnvelope\nENV · on the price chart\nLinear Regression Channel (last N bars)\nLinReg · on the price chart\nSTARC Bands\nSTARC · on the price chart\nATR Bands\nATR Bands · on the price chart\nFractal Chaos Bands\nFractal Bands · on the price chart\nStandard Error Bands\nStd Error Bands · on the price chart\nMoving Average Channel (average of highs and lows)\nMA Channel · on the price chart\nDouble Bollinger Bands (1 and 2 standard deviations)\nDouble BB · on the price chart\nAcceleration Bands\nAcceleration Bands · on the price chart\nNadaraya-Watson Envelope (recalculates on every new bar)\nNadaraya-Watson · on the price chart\nTurtle Trade Channels (entry and exit)\nTurtle Channels · on the price chart\nRSI Bands (prices where RSI would reach its levels)\nRSI Bands · on the price chart\nMedian (middle price with ATR bands)\nMedian · on the price chart\nTREND\nIchimoku Cloud\nIchimoku · on the price chart\nSupertrend\nSupertrend · on the price chart\nParabolic SAR\nPSAR · on the price chart\nWilliams Alligator\nAlligator · on the price chart\nChandelier Exit\nChandelier · on the price chart\nZig Zag\nZigZag · on the price chart\nWilliams Fractals\nFractals · on the price chart\nADX with +DI / -DI\nADX · own panel\nAroon Up / Down\nAroon · own panel\nVortex Indicator\nVortex · own panel\nChoppiness Index\nCHOP · own panel\nMass Index\nMass · own panel\nATR Trailing Stop (UT Bot style)\nATR Stop · on the price chart\nHalfTrend\nHalfTrend · on the price chart\nGann HiLo Activator\nGann HiLo · on the price chart\nSSL Channel\nSSL · on the price chart\nChande Kroll Stop\nChande Kroll · on the price chart\nLinear Regression Slope\nLinReg Slope · own panel\nAroon Oscillator\nAroon Osc · own panel\nADX Rating (ADXR)\nADXR · own panel\nTrend Intensity Index\nTII · own panel\nVertical Horizontal Filter\nVHF · own panel\nKaufman Efficiency Ratio\nEfficiency Ratio · own panel\nGator Oscillator\nGator · own panel\nVolatility Stop\nVolatility Stop · on the price chart\nDirectional Movement Index (+DI / -DI)\nDMI · own panel\nPolarized Fractal Ef"
+  },
+  "Alerts": {
+   "clicked": true,
+   "shot": "tool-alerts.png",
+   "panel_text": "Price alerts\n×\nNew alert for NIFTY · last price 25,921.80\nCreate alert\nAlerts show on this page. Link Telegram to also get them on your phone.\nLink Telegram\nNo alerts yet. Enter a price above and press Create alert.\nAlerts are checked about every 20 seconds while the market is open (9:15 am to 3:30 pm, Monday to Friday). Each alert fires once. For practice and learning only."
+  },
+  "Compare": {
+   "clicked": true,
+   "shot": "tool-compare.png",
+   "panel_text": "×\nStocks and indices\nFutures\nOptions\nMCX commodities\nCrypto, Gold, Silver\nNifty 50 index\n✓ Listed\nNifty Bank index\n✓ Listed\nFINNIFTY\nNifty Financial Services index\n+ Watch\nMIDCPNIFTY\nNifty Midcap Select index\n+ Watch\nINDIAVIX\nIndia VIX\n+ Watch\nType a stock name or NSE symbol. Tip: on the chart, just start typing."
+  }
+ },
+ "chart_types": [],
+ "body_text": "Chart Terminal\nOpen Dhan Account ↗\nProfile\nPlans\nLogout\nNIFTY\n1m\n5m\n15m\n1h\nD\nW\nM\nMore\n1 min\n2 min\n3 min\n5 min\n10 min\n15 min\n30 min\n45 min\n1 hour\n2 hour\n3 hour\n4 hour\n1 day\n1 week\n1 month\n3 months\n6 months\n12 months\nCandles\nHollow candles\nHeikin Ashi\nHollow candles (all)\nBars\nHigh-low\nColumns\nLine\nLine with markers\nStep line\nArea\nHLC area\nBaseline\nRenko\nLine break\nRange bars\nKagi\nPoint and Figure\n%\nlog\nMy watchlist (9)\n⋯\n+ Add\nSymbol\nLast\nChg\nChg%\n50\nNIFTY\n25,921.80\n202.35\n0.79%\nB\nBANKNIFTY\n64,552.90\n683.35\n1.07%\nR\nRELIANCE\n1,284.70\n5.90\n0.46%\nH\nHDFCBANK\n867.65\n13.65\n1.60%\nI\nICICIBANK\n1,674.00\n14.00\n0.84%\nI\nINFY\n1,204.00\n−24.00\n−1.95%\nT\nTCS\n2,646.60\n−23.50\n−0.88%\nS\nSBIN\n1,141.00\n10.50\n0.93%\nL\nLT\n4,163.50\n50.50\n1.23%\nUpperCircuit\nAI POWERED DASHBOARD\nCT\nChart Terminal\nHM\nHome\nRS\nResearch\nIP\nIPO\nMF\nMutual Funds\nTM\nTerminal\nTJ\nTrade Journal\nAL\nAlgo Trades\nFT\nFree Tools\nTU\nTutorials\nPL\nPlans\nInformation and education only · not investment advice",
+ "final_url": "https://app.uppercircuitstocks.com/chart-terminal.html?symbol=NIFTY"
+}
