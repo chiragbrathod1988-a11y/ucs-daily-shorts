@@ -45,6 +45,24 @@ async function clickText(page, label) {
   out.body_text = (await page.evaluate(() => document.body.innerText)).slice(0, 6000);
   await page.screenshot({ path: `${dir}/desktop-main.png` });
   out.views["desktop-main"] = "ok";
+  // every control's label/title, so new features can be found
+  out.controls = await page.evaluate(() => [...document.querySelectorAll("button,[role=button],[title],[aria-label]")]
+    .map((e) => [e.getAttribute("title"), e.getAttribute("aria-label"), (e.innerText || "").trim().slice(0, 40)].filter(Boolean).join(" | "))
+    .filter(Boolean)).catch(() => []);
+  // optional: click controls by title/aria-label: req.titles = ["Layout", ...]
+  for (const t of (req.titles || [])) {
+    const el = page.locator(`[title*="${t}" i], [aria-label*="${t}" i]`).first();
+    const key = "title-" + t.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    const before = await page.evaluate(() => document.body.innerText);
+    const ok = await el.isVisible().catch(() => false);
+    if (ok) await el.click({ timeout: 4000 }).catch(() => {});
+    await page.waitForTimeout(2500);
+    const after = await page.evaluate(() => document.body.innerText);
+    if (ok) await page.screenshot({ path: `${dir}/${key}.png` });
+    out.tools[key] = { clicked: ok, shot: ok ? `${key}.png` : undefined, panel_text: after.split("\n").filter((l) => l.trim() && !before.includes(l)).slice(0, 300).join("\n").slice(0, 4000) };
+    await page.keyboard.press("Escape").catch(() => {});
+    await page.waitForTimeout(800);
+  }
   for (const t of TOOLS) {
     const before = await page.evaluate(() => document.body.innerText);
     const ok = await clickText(page, t);
