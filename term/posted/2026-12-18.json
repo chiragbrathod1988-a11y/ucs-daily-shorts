@@ -1,0 +1,13 @@
+{
+ "features": [
+  "Multi-chart layout (up to 16 charts on one screen)"
+ ],
+ "instagram": "https://www.instagram.com/reel/DhEp_I6BP_N/",
+ "instagram_story": "queued 2026-12-18 07:46 IST",
+ "youtube": "https://www.youtube.com/watch?v=xd2gu4QzEas",
+ "tradingview_source": "https://www.tradingview.com/pricing/ (Compare plans, Charts per tab: Basic 1, Essential 2, Plus 4, Premium 8, Ultimate 16; also confirmed on https://in.tradingview.com/pricing/ Basic 1 / Essential 2)",
+ "terminal_proof": "term/2026-12-18d/seq-charts4.png (CHARTS ON SCREEN menu 1-16 + KEEP CHARTS IN STEP symbol/timeframe/crosshair), term/2026-12-18e/seq-charts4.png (4-chart layout), term/2026-12-18e/seq-charts16.png (16-chart layout)",
+ "rejected_today": "Intraday Renko/Kagi/P&F and range bars: proven in terminal (term/2026-12-18/view-5m-*.png) but TradingView pages did not confirm the Basic-plan limit, so not used",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_6ef267c83bc1"
+}
