@@ -59,6 +59,28 @@ async function clickText(page, label) {
     await page.keyboard.press("Escape").catch(() => {});
     await page.waitForTimeout(800);
   }
+  // optional chart views: req.chart_views = [{"interval":"5m","chart_type":"Renko"}, ...]
+  for (const v of (req.chart_views || [])) {
+    const key = `view-${(v.interval||"").replace(/[^a-z0-9]+/gi,"")}-${(v.chart_type||"").toLowerCase().replace(/[^a-z0-9]+/g,"-")}`;
+    const rec = { interval: v.interval, chart_type: v.chart_type };
+    if (v.interval) rec.interval_clicked = await clickText(page, v.interval);
+    await page.waitForTimeout(2500);
+    if (v.chart_type) {
+      let picked = false;
+      for (const sel of await page.locator("select").all()) {
+        const opts = await sel.locator("option").allInnerTexts().catch(() => []);
+        if (opts.map((o) => o.trim()).includes(v.chart_type)) { await sel.selectOption({ label: v.chart_type }).catch(() => {}); picked = true; break; }
+      }
+      if (!picked) { await clickText(page, "Candles"); await page.waitForTimeout(800); picked = await clickText(page, v.chart_type); }
+      rec.chart_type_picked = picked;
+    }
+    await page.waitForTimeout(4000);
+    rec.header_text = (await page.evaluate(() => document.body.innerText)).slice(0, 400);
+    await page.screenshot({ path: `${dir}/${key}.png` });
+    rec.shot = `${key}.png`;
+    out.chart_views = out.chart_views || [];
+    out.chart_views.push(rec);
+  }
   await ctx.close();
 }
 // ---- phone layout for the reel
