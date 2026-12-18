@@ -63,6 +63,23 @@ async function clickText(page, label) {
     await page.keyboard.press("Escape").catch(() => {});
     await page.waitForTimeout(800);
   }
+  // optional click sequences: req.sequences = [{"name":"charts4","steps":[{"title":"Number of charts"},{"text":"4"}]}]
+  for (const sq of (req.sequences || [])) {
+    const rec = { steps: [] };
+    for (const st of sq.steps) {
+      let ok = false;
+      if (st.title) { const el = page.locator(`[title*="${st.title}" i], [aria-label*="${st.title}" i]`).first(); ok = await el.isVisible().catch(() => false); if (ok) await el.click({ timeout: 4000 }).catch(() => { ok = false; }); }
+      else if (st.text) { const el = page.locator(`button:text-is("${st.text}"), [role=option]:text-is("${st.text}"), [role=menuitem]:text-is("${st.text}"), li:text-is("${st.text}"), div:text-is("${st.text}"), span:text-is("${st.text}")`); const n = await el.count(); for (let i = n - 1; i >= 0; i--) { if (await el.nth(i).isVisible().catch(() => false)) { await el.nth(i).click({ timeout: 4000 }).catch(() => {}); ok = true; break; } } }
+      else if (st.select) { for (const sel of await page.locator("select").all()) { const o = await sel.locator("option").allInnerTexts().catch(() => []); if (o.map((x) => x.trim()).includes(st.select)) { await sel.selectOption({ label: st.select }).catch(() => {}); ok = true; break; } } }
+      rec.steps.push({ ...st, ok });
+      await page.waitForTimeout(st.wait || 2500);
+    }
+    await page.waitForTimeout(3000);
+    rec.shot = `seq-${sq.name}.png`;
+    await page.screenshot({ path: `${dir}/${rec.shot}` });
+    rec.controls = await page.evaluate(() => [...document.querySelectorAll("[title]")].map((e) => e.getAttribute("title") + " | " + (e.innerText || "").trim().slice(0, 20))).catch(() => []);
+    out.sequences = out.sequences || {}; out.sequences[sq.name] = rec;
+  }
   for (const t of TOOLS) {
     const before = await page.evaluate(() => document.body.innerText);
     const ok = await clickText(page, t);
