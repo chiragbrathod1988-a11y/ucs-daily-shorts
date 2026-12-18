@@ -68,7 +68,13 @@ async function clickText(page, label) {
     const rec = { steps: [] };
     for (const st of sq.steps) {
       let ok = false;
-      if (st.title) { const el = page.locator(`[title*="${st.title}" i], [aria-label*="${st.title}" i]`).first(); ok = await el.isVisible().catch(() => false); if (ok) await el.click({ timeout: 4000 }).catch(() => { ok = false; }); }
+      if (st.title) {
+        const el = page.locator(`[title*="${st.title}" i], [aria-label*="${st.title}" i]`).first();
+        st.html = await el.evaluate((e) => e.outerHTML.slice(0, 600) + " || parent: " + (e.parentElement ? e.parentElement.outerHTML.slice(0, 300) : "")).catch((e) => "ERR " + e);
+        const tag = await el.evaluate((e) => e.tagName).catch(() => "");
+        if (tag === "SELECT" && st.value) { await el.selectOption(st.value).catch(() => {}); ok = true; }
+        else { await el.scrollIntoViewIfNeeded().catch(() => {}); ok = true; await el.click({ timeout: 4000, force: true }).catch(async () => { ok = await el.evaluate((e) => { e.click(); return true; }).catch(() => false); }); }
+      }
       else if (st.text) { const el = page.locator(`button:text-is("${st.text}"), [role=option]:text-is("${st.text}"), [role=menuitem]:text-is("${st.text}"), li:text-is("${st.text}"), div:text-is("${st.text}"), span:text-is("${st.text}")`); const n = await el.count(); for (let i = n - 1; i >= 0; i--) { if (await el.nth(i).isVisible().catch(() => false)) { await el.nth(i).click({ timeout: 4000 }).catch(() => {}); ok = true; break; } } }
       else if (st.select) { for (const sel of await page.locator("select").all()) { const o = await sel.locator("option").allInnerTexts().catch(() => []); if (o.map((x) => x.trim()).includes(st.select)) { await sel.selectOption({ label: st.select }).catch(() => {}); ok = true; break; } } }
       rec.steps.push({ ...st, ok });
