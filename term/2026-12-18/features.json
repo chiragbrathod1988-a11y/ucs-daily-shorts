@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-18",
+ "url": "https://app.uppercircuitstocks.com/chart-terminal.html?symbol=NIFTY",
+ "views": {
+  "desktop-main": "ok",
+  "mobile-main": "ok"
+ },
+ "tools": {
+  "Candles": {
+   "clicked": false
+  },
+  "Patterns": {
+   "clicked": true,
+   "shot": "tool-patterns.png",
+   "panel_text": "Candlestick patterns are marked on the chart. Move the pointer over a candle to see the pattern name."
+  },
+  "Compare": {
+   "clicked": true,
+   "shot": "tool-compare.png",
+   "panel_text": "×\nStocks and indices\nFutures\nOptions\nMCX commodities\nCrypto, Gold, Silver\nNifty 50 index\n✓ Listed\nNifty Bank index\n✓ Listed\nFINNIFTY\nNifty Financial Services index\n+ Watch\nMIDCPNIFTY\nNifty Midcap Select index\n+ Watch\nINDIAVIX\nIndia VIX\n+ Watch\nType a stock name or NSE symbol. Tip: on the chart, just start typing."
+  }
+ },
+ "chart_types": [],
+ "body_text": "Chart Terminal\nOpen Dhan Account ↗\nProfile\nPlans\nLogout\nNIFTY\n1m\n5m\n15m\n1h\nD\nW\nM\nMore\n1 min\n2 min\n3 min\n5 min\n10 min\n15 min\n30 min\n45 min\n1 hour\n2 hour\n3 hour\n4 hour\n1 day\n1 week\n1 month\n3 months\n6 months\n12 months\nCandles\nHollow candles\nHeikin Ashi\nHollow candles (all)\nBars\nHigh-low\nColumns\nLine\nLine with markers\nStep line\nArea\nHLC area\nBaseline\nRenko\nLine break\nRange bars\nKagi\nPoint and Figure\n%\nlog\nMy watchlist (9)\n⋯\n+ Add\nSymbol\nLast\nChg\nChg%\n50\nNIFTY\n25,666.70\n−233.90\n−0.90%\nB\nBANKNIFTY\n63,250.95\n−830.80\n−1.30%\nR\nRELIANCE\n1,240.00\n−31.00\n−2.44%\nH\nHDFCBANK\n879.00\n4.80\n0.55%\nI\nICICIBANK\n1,633.30\n−34.20\n−2.05%\nI\nINFY\n1,127.80\n−36.30\n−3.12%\nT\nTCS\n2,562.10\n−67.90\n−2.58%\nS\nSBIN\n1,074.00\n−45.40\n−4.06%\nL\nLT\n4,290.00\n29.00\n0.68%\nUpperCircuit\nAI POWERED DASHBOARD\nCT\nChart Terminal\nHM\nHome\nRS\nResearch\nIP\nIPO\nMF\nMutual Funds\nTM\nTerminal\nTJ\nTrade Journal\nAL\nAlgo Trades\nFT\nFree Tools\nTU\nTutorials\nPL\nPlans\nInformation and education only · not investment advice",
+ "final_url": "https://app.uppercircuitstocks.com/chart-terminal.html?symbol=NIFTY",
+ "chart_views": [
+  {
+   "interval": "5m",
+   "chart_type": "Renko",
+   "interval_clicked": true,
+   "chart_type_picked": true,
+   "header_text": "Chart Terminal\nOpen Dhan Account ↗\nProfile\nPlans\nLogout\nNIFTY\n1m\n5m\n15m\n1h\nD\nW\nM\nMore\n1 min\n2 min\n3 min\n5 min\n10 min\n15 min\n30 min\n45 min\n1 hour\n2 hour\n3 hour\n4 hour\n1 day\n1 week\n1 month\n3 months\n6 months\n12 months\nCandles\nHollow candles\nHeikin Ashi\nHollow candles (all)\nBars\nHigh-low\nColumns\nLine\nLine with markers\nStep line\nArea\nHLC area\nBaseline\nRenko\nLine break\nRange bars\nKagi\nPoint and Figure\n%",
+   "shot": "view-5m-renko.png"
+  },
+  {
+   "interval": "5m",
+   "chart_type": "Kagi",
+   "interval_clicked": true,
+   "chart_type_picked": true,
+   "header_text": "Chart Terminal\nOpen Dhan Account ↗\nProfile\nPlans\nLogout\nNIFTY\n1m\n5m\n15m\n1h\nD\nW\nM\nMore\n1 min\n2 min\n3 min\n5 min\n10 min\n15 min\n30 min\n45 min\n1 hour\n2 hour\n3 hour\n4 hour\n1 day\n1 week\n1 month\n3 months\n6 months\n12 months\nCandles\nHollow candles\nHeikin Ashi\nHollow candles (all)\nBars\nHigh-low\nColumns\nLine\nLine with markers\nStep line\nArea\nHLC area\nBaseline\nRenko\nLine break\nRange bars\nKagi\nPoint and Figure\n%",
+   "shot": "view-5m-kagi.png"
+  },
+  {
+   "interval": "5m",
+   "chart_type": "Point and Figure",
+   "interval_clicked": true,
+   "chart_type_picked": true,
+   "header_text": "Chart Terminal\nOpen Dhan Account ↗\nProfile\nPlans\nLogout\nNIFTY\n1m\n5m\n15m\n1h\nD\nW\nM\nMore\n1 min\n2 min\n3 min\n5 min\n10 min\n15 min\n30 min\n45 min\n1 hour\n2 hour\n3 hour\n4 hour\n1 day\n1 week\n1 month\n3 months\n6 months\n12 months\nCandles\nHollow candles\nHeikin Ashi\nHollow candles (all)\nBars\nHigh-low\nColumns\nLine\nLine with markers\nStep line\nArea\nHLC area\nBaseline\nRenko\nLine break\nRange bars\nKagi\nPoint and Figure\n%",
+   "shot": "view-5m-point-and-figure.png"
+  },
+  {
+   "interval": "5m",
+   "chart_type": "Range bars",
+   "interval_clicked": true,
+   "chart_type_picked": true,
+   "header_text": "Chart Terminal\nOpen Dhan Account ↗\nProfile\nPlans\nLogout\nNIFTY\n1m\n5m\n15m\n1h\nD\nW\nM\nMore\n1 min\n2 min\n3 min\n5 min\n10 min\n15 min\n30 min\n45 min\n1 hour\n2 hour\n3 hour\n4 hour\n1 day\n1 week\n1 month\n3 months\n6 months\n12 months\nCandles\nHollow candles\nHeikin Ashi\nHollow candles (all)\nBars\nHigh-low\nColumns\nLine\nLine with markers\nStep line\nArea\nHLC area\nBaseline\nRenko\nLine break\nRange bars\nKagi\nPoint and Figure\n%",
+   "shot": "view-5m-range-bars.png"
+  }
+ ]
+}
