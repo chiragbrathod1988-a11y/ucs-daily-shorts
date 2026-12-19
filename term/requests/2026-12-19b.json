@@ -1,0 +1,1 @@
+{"date":"2026-12-19b","symbol":"NIFTY","tools":["Copilot"],"sequences":[{"name":"copilot-ema","steps":[{"title":"Copilot:"},{"text":"Add 20 and 200 EMA","wait":20000}]},{"name":"copilot-explain","steps":[{"title":"Copilot:"},{"text":"Explain this chart","wait":25000}]}]}
