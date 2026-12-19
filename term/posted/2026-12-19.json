@@ -1,0 +1,13 @@
+{
+ "features": [
+  "AI Copilot (chart assistant that changes the chart on command)"
+ ],
+ "instagram": "https://www.instagram.com/reel/DhHM73kzg2g/",
+ "instagram_story": "queued 2026-12-19 ~07:31 IST",
+ "youtube": "https://www.youtube.com/watch?v=wwlUZRWT494",
+ "tradingview_source": "https://www.tradingview.com/support/solutions/43000795131-getting-started-with-ai-copilot/ ('AI Copilot is available on every paid TradingView plan — Essential, Plus, Premium, and Ultimate'; 'Access comes through a separate add-on on top of your main plan') + https://in.tradingview.com/pricing/ (Essential/Plus/Premium 'AI Copilot only as a paid add-on', Ultimate 'AI Copilot included')",
+ "terminal_proof": "term/2026-12-19b/tool-copilot.png (Copilot panel: 'Add 20 and 200 EMA' -> 'Done. Added Exponential Moving Average (20) / (200)', 'For learning only. Not investment advice.')",
+ "rejected_today": "Multiple watchlists: proven in terminal (term/2026-12-19/title-watchlist-options.png) but TradingView pricing page had no watchlist-count row, so not used",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_d55b70f72087"
+}
