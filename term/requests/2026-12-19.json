@@ -1,0 +1,1 @@
+{"date":"2026-12-19","symbol":"NIFTY","tools":[],"titles":["Watchlist options","Choose a watchlist"],"sequences":[{"name":"wlmenu","steps":[{"title":"Watchlist options"}]},{"name":"wlnew","steps":[{"title":"Watchlist options"},{"text":"New watchlist"}]}]}
