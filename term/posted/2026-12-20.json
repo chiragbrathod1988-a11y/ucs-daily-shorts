@@ -1,0 +1,12 @@
+{
+ "features": [
+  "Intraday Renko / Kagi / Point & Figure / Line break charts (5 min)"
+ ],
+ "instagram": "https://www.instagram.com/reel/DhJyEjBAVII/",
+ "instagram_story": "queued 2026-12-20 ~07:47 IST",
+ "youtube": "https://www.youtube.com/watch?v=seZ8whNOrgY",
+ "tradingview_source": "https://www.tradingview.com/pricing/ ('Intraday price-based charts' listed in Essential, Plus, Premium, Ultimate; Essential $12.95/mo, Plus $29.95/mo, Premium $59.95/mo, Ultimate $199.95/mo special price billed annually) + https://www.tradingview.com/support/solutions/43000703407-chart-types-available-on-tradingview/ (Renko, Line break, Kagi, Point and figure, Range are the price-based types)",
+ "terminal_proof": "term/2026-12-20/view-5m-renko.png ('NIFTY · 5m · Renko'), view-5m-kagi.png ('5m · Kagi'), view-5m-point-and-figure.png ('5m · P&F'), view-5m-line-break.png",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_a680e735dcb4"
+}
