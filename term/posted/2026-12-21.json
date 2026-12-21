@@ -1,0 +1,11 @@
+{
+ "features": ["Stock Screener (2,205 NSE stocks; P/E, ROE, debt/equity, dividend, 52-week filters; CSV export)"],
+ "instagram": "https://www.instagram.com/reel/DhMYQd5t_Qc/",
+ "instagram_story": "queued 2026-12-21 ~07:46 IST",
+ "youtube": "https://www.youtube.com/watch?v=fFOpa3LY2fE",
+ "tradingview_source": "none - Chirag chose 'Screener, no TV price claim' (21 Dec 2026): no TradingView plan/limit for the screener could be confirmed on TradingView's own pages, so the reel makes no TradingView price or plan claim",
+ "terminal_proof": "term/2026-12-21/tool-screener.png ('Stock Screener 2205 of 2205 stocks', P/E, ROE %, Debt/Eq %, Div %, Near 52-week high/low chips, Export CSV)",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_e87383e4c460",
+ "note": "Morning run skipped first (no verifiable TradingView limit); Chirag then chose the screener reel and a 7-day repeat rule for future runs."
+}
