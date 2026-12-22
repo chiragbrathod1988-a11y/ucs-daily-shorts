@@ -1,0 +1,11 @@
+{
+ "features": ["Custom timeframes (2/3/10/45 min, 2/3/4 hour, 3/6/12 months)"],
+ "instagram": "https://www.instagram.com/reel/DhO7GJzujwv/",
+ "instagram_story": "queued 2026-12-22 ~07:30 IST",
+ "youtube": "https://www.youtube.com/watch?v=zyn0IA6uMog",
+ "tradingview_source": "https://www.tradingview.com/pricing/ (Compare plans: 'Custom intervals: minutes, hours, days, weeks, months' - Basic 'Not included'; Essential, Plus, Premium, Ultimate 'Included'). Note: the fetch tool served a stored copy retrieved 2026-12-21 14:59 UTC; the first live fetch was blocked by an unanswered permission prompt. No price quoted, plan names only.",
+ "terminal_proof": "term/2026-12-22/desktop-main.png (toolbar 1m 5m 15m 1h D W M More) + features.json body_text listing 1/2/3/5/10/15/30/45 min, 1/2/3/4 hour, 1 day/week/month, 3/6/12 months",
+ "repeat_rule": "7-day repeat (Chirag, 21 Dec 2026): no feature unused in 20 days could be matched to a confirmed TradingView plan; custom timeframes last used 15 Dec. Fresh angle: odd intervals 2/3/10/45 min, 2/3/4 h, 3/6/12 months.",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_e5c9b8de0c7b"
+}
