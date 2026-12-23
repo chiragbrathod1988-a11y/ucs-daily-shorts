@@ -1,0 +1,12 @@
+{
+ "features": ["Bar Replay (fresh angle: intraday replay history per TradingView plan)"],
+ "instagram": "https://www.instagram.com/reel/DhR5xIvzQnW/",
+ "instagram_story": "queued 2026-12-23 ~11:14 IST",
+ "youtube": "https://www.youtube.com/watch?v=bAMgwW5Dk94",
+ "tradingview_source": "https://www.tradingview.com/pricing/ ('Bar replay' listed on Essential, Plus, Premium, Ultimate; Essential 'Special price: $12.95 / mo billed annually') + https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/ (intraday Bar Replay: Essential 6 months of 1-minute data, Plus 1 year, Premium/Ultimate all stored data). Fetch tool served stored copies retrieved 2026-12-22 16:58 UTC.",
+ "terminal_proof": "term/2026-12-23/tool-replay.png (replay button active, banner 'Bar replay: click the candle where the replay should start. Esc cancels.')",
+ "repeat_rule": "7-day repeat (Chirag, 21 Dec 2026): no 20-day-unused feature matched a TradingView plan row (patterns/compare/calendar/CSV not confirmable). Bar Replay last used 15 Dec.",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_f2c94dadbddd",
+ "note": "Retry run; posted ~11:12 IST, later than the 8:00 target."
+}
