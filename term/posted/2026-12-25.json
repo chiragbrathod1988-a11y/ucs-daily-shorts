@@ -1,0 +1,14 @@
+{
+ "features": [
+  "Indicators per chart (fresh angle: TradingView plan ladder Essential 5 / Plus 10 / Premium 25 with prices, vs 75+ indicators in Chart Terminal)"
+ ],
+ "instagram": "https://www.instagram.com/reel/DhWpqYKzN-O/",
+ "instagram_story": "queued 2026-12-25 ~07:33 IST",
+ "youtube": "https://www.youtube.com/watch?v=_cjdADNIZ4U",
+ "tradingview_source": "https://www.tradingview.com/pricing/ (live page, fetched 25 Dec 2026: Essential '5 indicators per chart', Plus '10', Premium '25', Ultimate '50'; 'Special price' $12.95 / $29.95 / $59.95 per mo, billed annually for Essential / Plus / Premium)",
+ "terminal_proof": "term/2026-12-25/tool-indicators.png + features.json (Indicators panel lists 75+ indicators, each with an Add button: moving averages, Bollinger Bands, Supertrend, Ichimoku and more)",
+ "repeat_rule": "7-day repeat (Chirag, 21 Dec 2026): no 20-day-unused feature (patterns, compare, calendar, MCX watchlist, CSV) matched a TradingView pricing row; Indicators per chart last used 17 Dec.",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_b79414eda8d4",
+ "note": "Posted ~07:28 IST (ready before 8:00)."
+}
