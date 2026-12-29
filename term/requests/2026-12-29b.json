@@ -1,0 +1,3 @@
+{"date":"2026-12-29b","symbol":"NIFTY","tools":["Alerts"],"sequences":[
+{"name":"alert-indicator","steps":[{"title":"Alerts"},{"text":"Indicator"},{"js":"[...document.querySelectorAll('select')].map(s=>[...s.options].map(o=>o.text).join(' / ')).join(' || ')+' ## '+[...document.querySelectorAll('div,section,dialog')].filter(e=>e.innerText&&e.innerText.trim().startsWith('Alerts')&&e.offsetWidth>300).map(e=>e.innerText).pop()"}]},
+{"name":"alert-trendline","steps":[{"text":"Trend line"},{"js":"[...document.querySelectorAll('select')].map(s=>[...s.options].map(o=>o.text).join(' / ')).join(' || ')+' ## '+[...document.querySelectorAll('div,section,dialog')].filter(e=>e.innerText&&e.innerText.trim().startsWith('Alerts')&&e.offsetWidth>300).map(e=>e.innerText).pop()"}]}]}
