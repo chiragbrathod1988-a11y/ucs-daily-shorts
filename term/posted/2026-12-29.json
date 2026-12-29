@@ -1,0 +1,14 @@
+{
+ "features": [
+  "Indicator alerts (indicator crosses above/below a value or line)",
+  "Trend line alerts"
+ ],
+ "instagram": "https://www.instagram.com/reel/Dhg-Yz1iINH/",
+ "instagram_story": "published 2026-12-29 (post_id 18282416545305462)",
+ "youtube": "https://www.youtube.com/watch?v=HrTLiYpRYL0",
+ "tradingview_source": "https://www.tradingview.com/pricing/ (technical alerts: Essential 20, Plus 100, Premium 400). Fetch tool served a stored copy retrieved 2026-12-28 22:41 UTC (29 Dec 04:11 IST). Plan names and limits only, no price quoted; the page does not list the Basic plan's technical alerts, so nothing was said about Basic.",
+ "terminal_proof": "term/2026-12-29b/seq-alert-indicator.png, seq-alert-trendline.png (Alerts panel tabs Price / Indicator / Trend line, 'crosses above', Create alert, Link Telegram, 'checked on our server, even when this page is closed')",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_4a680a844e9a",
+ "note": "Manual re-run. The earlier run today skipped (term/skipped/2026-12-29.json) because the pricing page needed an approval; it was readable this time. Posted 07:41 IST."
+}
