@@ -1,0 +1,14 @@
+{
+ "features": [
+  "Bar Replay (fresh angle: real 5-minute replay running, step by step, 1,200 candles, 1x-30x)"
+ ],
+ "instagram": "https://www.instagram.com/reel/DhjjYdDBuzh/",
+ "instagram_story": "queued 2026-12-30 ~07:45 IST",
+ "youtube": "https://www.youtube.com/watch?v=XyDz7XQhkVg",
+ "tradingview_source": "https://www.tradingview.com/support/solutions/43000692816-how-much-data-is-available-for-bar-replay/ (fetched 30 Dec 2026: intraday Bar Replay data listed for Essential, Plus, Premium and professional plans). The pricing page could not be read (permission prompt unanswered). Plan names only, no price quoted.",
+ "terminal_proof": "term/2026-12-30d/seq-r0..r4.png (5m chart, 'click the candle where the replay should start', Play/Pause, 'candle 1114 of 1200', speeds 1x 2x 5x 10x 30x)",
+ "repeat_rule": "7-day repeat (Chirag, 21 Dec 2026): Bar Replay last used 23 Dec. Unused features checked first (watchlists, saved layouts, volume profile, footprint): no TradingView page read today confirmed a plan for a feature our terminal also has.",
+ "honesty_note": "Our terminal replays 1,200 five-minute candles; TradingView paid plans go back much further. Do not compare replay history depth as if ours were longer.",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_d68a0407d7f4"
+}
