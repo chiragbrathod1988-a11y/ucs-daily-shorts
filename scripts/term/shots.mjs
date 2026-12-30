@@ -77,6 +77,7 @@ async function clickText(page, label) {
       }
       else if (st.text) { const el = page.locator(`button:text-is("${st.text}"), [role=option]:text-is("${st.text}"), [role=menuitem]:text-is("${st.text}"), li:text-is("${st.text}"), div:text-is("${st.text}"), span:text-is("${st.text}")`); const n = await el.count(); for (let i = n - 1; i >= 0; i--) { if (await el.nth(i).isVisible().catch(() => false)) { await el.nth(i).click({ timeout: 4000 }).catch(() => {}); ok = true; break; } } }
       else if (st.js) { st.result = await page.evaluate(st.js).catch((e) => "ERR " + e); ok = !String(st.result).startsWith("ERR"); }
+      else if (st.mouse) { await page.mouse.move(st.mouse[0], st.mouse[1]); await page.waitForTimeout(300); await page.mouse.click(st.mouse[0], st.mouse[1]); ok = true; }
       else if (st.select) { for (const sel of await page.locator("select").all()) { const o = await sel.locator("option").allInnerTexts().catch(() => []); if (o.map((x) => x.trim()).includes(st.select)) { await sel.selectOption({ label: st.select }).catch(() => {}); ok = true; break; } } }
       rec.steps.push({ ...st, ok });
       await page.waitForTimeout(st.wait || 2500);
