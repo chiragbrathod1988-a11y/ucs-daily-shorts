@@ -17,8 +17,15 @@ const out = { date: D, url: URL, views: {}, tools: {}, chart_types: [], body_tex
 const browser = await chromium.launch();
 async function session(name, viewport, mobile) {
   const ctx = await browser.newContext({
-    viewport, deviceScaleFactor: mobile ? 1080 / viewport.width : 1.5, isMobile: mobile, hasTouch: mobile,
+    viewport, deviceScaleFactor: mobile ? 1080 / viewport.width : 1.5, isMobile: mobile, hasTouch: mobile, ...(req.block_writes ? { serviceWorkers: "block" } : {}),
     userAgent: mobile ? "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Mobile Safari/537.36" : undefined,
+  });
+  // req.block_writes: nothing done in this throwaway session may reach the account (demo layouts etc.)
+  if (req.block_writes) await ctx.route("**/*", (r) => {
+    const q = r.request();
+    if (["GET", "HEAD", "OPTIONS"].includes(q.method())) return r.fallback();
+    (out.blocked = out.blocked || []).push(q.method() + " " + q.url().split("?")[0]);
+    return r.abort();
   });
   await ctx.addInitScript((tok) => { try { localStorage.setItem("pt_token", tok); localStorage.setItem("push_asked", "1"); } catch (e) {} }, T);
   const page = await ctx.newPage();
