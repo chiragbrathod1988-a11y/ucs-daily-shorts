@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-31c",
+ "tools": [],
+ "block_writes": true,
+ "sequences": [
+  {
+   "name": "six",
+   "steps": [
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('button')].find(e=>/skip tour/i.test(e.innerText));if(b)b.click();return b?'skipped':'none'})()"
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='NIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "D",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"Nifty Swing\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='BANKNIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "5m",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"BankNifty Intraday\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='RELIANCE'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "W",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"Reliance Weekly\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='TCS'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "1h",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"TCS 1 Hour\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='SBIN'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "15m",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"SBIN 15 Min\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='ITC'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "M",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"ITC Monthly\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 1200
+    },
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('button')].filter(e=>/layout|Swing|Intraday|Weekly|Hour|Min|Monthly/i.test(e.innerText)&&e.offsetWidth);return b.map(e=>e.outerHTML.slice(0,250)+JSON.stringify(e.getBoundingClientRect())).join('\\n')})()",
+     "wait": 300
+    }
+   ]
+  },
+  {
+   "name": "open1",
+   "steps": [
+    {
+     "title": "Saved layouts",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('[data-cm]')].find(e=>e.innerText.includes('BankNifty Intraday')&&!/delete/i.test(e.innerText));if(!b)return 'ERR';b.click();return b.outerHTML})()",
+     "wait": 8000
+    },
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('button')].find(e=>/skip tour/i.test(e.innerText));if(b)b.click();return b?'skipped':'none'})()",
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "name": "open2",
+   "steps": [
+    {
+     "title": "Saved layouts",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('[data-cm]')].find(e=>e.innerText.includes('Reliance Weekly')&&!/delete/i.test(e.innerText));if(!b)return 'ERR';b.click();return b.outerHTML})()",
+     "wait": 8000
+    },
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('button')].find(e=>/skip tour/i.test(e.innerText));if(b)b.click();return b?'skipped':'none'})()",
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "name": "open3",
+   "steps": [
+    {
+     "title": "Saved layouts",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('[data-cm]')].find(e=>e.innerText.includes('Nifty Swing')&&!/delete/i.test(e.innerText));if(!b)return 'ERR';b.click();return b.outerHTML})()",
+     "wait": 8000
+    },
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('button')].find(e=>/skip tour/i.test(e.innerText));if(b)b.click();return b?'skipped':'none'})()",
+     "wait": 800
+    }
+   ]
+  },
+  {
+   "name": "eleven",
+   "steps": [
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='INFY'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "D",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"Infy Daily\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='HDFCBANK'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "1h",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"HDFC Bank 1 Hour\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='ICICIBANK'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "15m",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"ICICI 15 Min\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='LT'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "W",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"LT Weekly\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='NIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>1050)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 3000
+    },
+    {
+     "text": "5m",
+     "wait": 3000
+    },
+    {
+     "js": "window.prompt=()=>\"Nifty Scalping\";'set'",
+     "wait": 200
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 700
+    },
+    {
+     "js": "(()=>{const b=document.querySelector('[data-cm=laysave]');if(!b)return 'ERR';b.click();return 'ok'})()",
+     "wait": 900
+    },
+    {
+     "title": "Saved layouts",
+     "wait": 1200
+    }
+   ]
+  }
+ ]
+}
