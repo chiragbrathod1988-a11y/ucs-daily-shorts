@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-31",
+ "symbol": "NIFTY",
+ "tools": [
+  "Indicators"
+ ],
+ "titles": [
+  "Lines, channels"
+ ],
+ "sequences": [
+  {
+   "name": "src",
+   "steps": [
+    {
+     "js": "(async()=>{let out=[];const urls=[location.href,...[...document.scripts].map(s=>s.src).filter(u=>u.startsWith(location.origin))];for(const u of urls){try{const t=await (await fetch(u)).text();const re=/saved layouts|savelayout|layoutsave|layouts?['\"`)\\] ]*[:=]|\\/layouts?|MAX_LAY|MAX_DRAW|maxDraw/gi;let m,last=-999,c=0;while((m=re.exec(t))&&c<25){if(m.index-last<350)continue;last=m.index;c++;out.push(u.split('/').pop()+'@'+m.index+': '+t.slice(Math.max(0,m.index-150),m.index+350))}}catch(e){out.push('x '+e)}}return out.join('\\n#####\\n')})()"
+    }
+   ]
+  },
+  {
+   "name": "layouts",
+   "steps": [
+    {
+     "title": "Saved layouts"
+    },
+    {
+     "js": "(()=>{const h=[...document.querySelectorAll('*')].filter(e=>e.offsetWidth&&e.children.length===0&&/layout/i.test(e.textContent||'')||/layout/i.test(e.placeholder||''));let o=h.map(e=>e.outerHTML.slice(0,200)).join('\\n');let p=h[0];for(let i=0;i<4&&p&&p.parentElement;i++)p=p.parentElement;return o+'\\nPANEL '+(p?p.innerText.slice(0,1500)+p.outerHTML.slice(0,4000):'')})()"
+    }
+   ]
+  }
+ ]
+}
