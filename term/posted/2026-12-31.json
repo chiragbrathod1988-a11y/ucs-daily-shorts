@@ -1,0 +1,14 @@
+{
+ "features": [
+  "Saved chart layouts (named layouts: symbol, timeframe, indicators; 11 saved and reopened today)"
+ ],
+ "instagram": "https://www.instagram.com/reel/DhmHyMAvD8D/",
+ "instagram_story": "queued 2026-12-31 ~07:43 IST",
+ "youtube": "booked 2026-12-31 18:23 IST (channel daily limit reached; uploads by itself, do not re-upload)",
+ "tradingview_source": "https://www.tradingview.com/pricing/ (Compare plans, 'Saved chart layouts': Basic 1, Essential 5, Plus 10, Premium Unlimited, Ultimate Unlimited). Fetch tool served a stored copy retrieved 2026-12-30 02:08 UTC, not a live read. No price quoted.",
+ "terminal_proof": "term/2026-12-31c/seq-eleven.png (11 saved layouts), seq-six.png, seq-open1..3.png (BankNifty Intraday, Reliance Weekly, Nifty Swing reopened)",
+ "honesty_note": "The terminal keeps only the newest 20 saved layouts (code: slice(-20)); never say unlimited.",
+ "ops_note": "Demo layouts were made with block_writes:true (shots.mjs), so nothing was written to Chirag's account. His saved account settings did not load in today's screenshots (new-user defaults shown); UCS_DASH_TOKEN may be expired or the state API failed.",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_55d4d6d5f4d6"
+}
