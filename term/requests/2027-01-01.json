@@ -1,0 +1,120 @@
+{
+ "date": "2027-01-01",
+ "symbol": "NIFTY",
+ "tools": [
+  "Indicators",
+  "Alerts",
+  "Calendar"
+ ],
+ "block_writes": true,
+ "sequences": [
+  {
+   "name": "wl-menu",
+   "steps": [
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('button')].find(e=>/skip tour/i.test(e.innerText));if(b)b.click();return b?'skipped':'none'})()"
+    },
+    {
+     "title": "Watchlist options"
+    },
+    {
+     "js": "(()=>{const m=[...document.querySelectorAll('*')].filter(e=>/export/i.test(e.textContent)&&e.offsetWidth&&e.children.length<15).pop();return m?m.parentElement.innerText.slice(0,1200):'ERR'})()"
+    }
+   ]
+  },
+  {
+   "name": "wl-choose",
+   "steps": [
+    {
+     "js": "document.body.click();document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}));'ok'"
+    },
+    {
+     "js": "[...document.querySelectorAll('select')].filter(e=>e.offsetWidth).map(e=>e.title+': '+[...e.options].map(o=>o.text.trim()).join(', ')).join(' || ')"
+    }
+   ]
+  },
+  {
+   "name": "tf-menu",
+   "steps": [
+    {
+     "title": "All timeframes"
+    },
+    {
+     "js": "(()=>{const m=[...document.querySelectorAll('*')].filter(e=>/45 min/i.test(e.textContent)&&e.offsetWidth).pop();let p=m;for(let i=0;i<3&&p;i++)p=p.parentElement;return p?p.innerText.slice(0,1500):'ERR'})()"
+    }
+   ]
+  },
+  {
+   "name": "range",
+   "steps": [
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}));'ok'",
+     "wait": 500
+    },
+    {
+     "title": "Minimise the watchlist"
+    },
+    {
+     "text": "5m",
+     "wait": 5000
+    },
+    {
+     "js": "(()=>{const s=document.querySelector('select[title=\"Chart type\"]');const o=[...s.options].find(o=>o.text.trim().toLowerCase().startsWith('range'));if(!o)return 'ERR '+[...s.options].map(o=>o.text).join('|');s.value=o.value;s.dispatchEvent(new Event('change',{bubbles:true}));return o.text})()",
+     "wait": 5000
+    }
+   ]
+  },
+  {
+   "name": "linebreak",
+   "steps": [
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}));'ok'",
+     "wait": 500
+    },
+    {
+     "js": "(()=>{const s=document.querySelector('select[title=\"Chart type\"]');const o=[...s.options].find(o=>o.text.trim().toLowerCase().startsWith('line '));if(!o)return 'ERR '+[...s.options].map(o=>o.text).join('|');s.value=o.value;s.dispatchEvent(new Event('change',{bubbles:true}));return o.text})()",
+     "wait": 5000
+    }
+   ]
+  },
+  {
+   "name": "renko",
+   "steps": [
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}));'ok'",
+     "wait": 500
+    },
+    {
+     "js": "(()=>{const s=document.querySelector('select[title=\"Chart type\"]');const o=[...s.options].find(o=>o.text.trim().toLowerCase().startsWith('renko'));if(!o)return 'ERR '+[...s.options].map(o=>o.text).join('|');s.value=o.value;s.dispatchEvent(new Event('change',{bubbles:true}));return o.text})()",
+     "wait": 5000
+    }
+   ]
+  },
+  {
+   "name": "kagi",
+   "steps": [
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}));'ok'",
+     "wait": 500
+    },
+    {
+     "js": "(()=>{const s=document.querySelector('select[title=\"Chart type\"]');const o=[...s.options].find(o=>o.text.trim().toLowerCase().startsWith('kagi'));if(!o)return 'ERR '+[...s.options].map(o=>o.text).join('|');s.value=o.value;s.dispatchEvent(new Event('change',{bubbles:true}));return o.text})()",
+     "wait": 5000
+    }
+   ]
+  },
+  {
+   "name": "pnf",
+   "steps": [
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape'}));'ok'",
+     "wait": 500
+    },
+    {
+     "js": "(()=>{const s=document.querySelector('select[title=\"Chart type\"]');const o=[...s.options].find(o=>o.text.trim().toLowerCase().startsWith('point'));if(!o)return 'ERR '+[...s.options].map(o=>o.text).join('|');s.value=o.value;s.dispatchEvent(new Event('change',{bubbles:true}));return o.text})()",
+     "wait": 5000
+    }
+   ]
+  }
+ ]
+}
