@@ -1,0 +1,210 @@
+{
+ "date": "2027-01-01b",
+ "symbol": "NIFTY",
+ "tools": [],
+ "block_writes": true,
+ "sequences": [
+  {
+   "name": "menu",
+   "steps": [
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('button')].find(e=>/skip tour/i.test(e.innerText));if(b)b.click();return b?'skipped':'none'})()",
+     "wait": 800
+    },
+    {
+     "title": "Number of charts"
+    }
+   ]
+  },
+  {
+   "name": "two",
+   "steps": [
+    {
+     "js": "(() => { const all=[...document.querySelectorAll('*')]; const head=all.find(e=>e.children.length===0 && /CHARTS ON SCREEN/i.test(e.textContent)); if(!head) return 'ERR nohead'; let panel=head.parentElement; while(panel && !/KEEP CHARTS/i.test(panel.textContent)) panel=panel.parentElement; if(!panel) return 'ERR nopanel'; const lab=[...panel.querySelectorAll('*')].find(e=>e.children.length===0 && e.textContent.trim()==='2'); if(!lab) return 'ERR nolabel '; const row=lab.parentElement; const t=[...row.querySelectorAll('button,[data-layout],[title],svg,div')].filter(e=>e!==lab && !e.contains(lab))[0]; (t.closest('button')||t).dispatchEvent(new MouseEvent('click',{bubbles:true})); return 'clicked '+panel.innerText.slice(0,600); })()",
+     "wait": 6000
+    },
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));document.body.click();'ok'",
+     "wait": 600
+    }
+   ]
+  },
+  {
+   "name": "four-raw",
+   "steps": [
+    {
+     "title": "Number of charts"
+    },
+    {
+     "js": "(() => { const all=[...document.querySelectorAll('*')]; const head=all.find(e=>e.children.length===0 && /CHARTS ON SCREEN/i.test(e.textContent)); if(!head) return 'ERR nohead'; let panel=head.parentElement; while(panel && !/KEEP CHARTS/i.test(panel.textContent)) panel=panel.parentElement; if(!panel) return 'ERR nopanel'; const lab=[...panel.querySelectorAll('*')].find(e=>e.children.length===0 && e.textContent.trim()==='4'); if(!lab) return 'ERR nolabel '; const row=lab.parentElement; const t=[...row.querySelectorAll('button,[data-layout],[title],svg,div')].filter(e=>e!==lab && !e.contains(lab))[0]; (t.closest('button')||t).dispatchEvent(new MouseEvent('click',{bubbles:true})); return 'clicked '+panel.innerText.slice(0,600); })()",
+     "wait": 6000
+    },
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));document.body.click();'ok'",
+     "wait": 600
+    }
+   ]
+  },
+  {
+   "name": "foursym",
+   "steps": [
+    {
+     "mouse": [
+      450,
+      290
+     ],
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='NIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>950)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 2500
+    },
+    {
+     "mouse": [
+      800,
+      290
+     ],
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='BANKNIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>950)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 2500
+    },
+    {
+     "mouse": [
+      450,
+      670
+     ],
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='RELIANCE'&&e.offsetWidth&&e.getBoundingClientRect().x>950)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 2500
+    },
+    {
+     "mouse": [
+      800,
+      670
+     ],
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='HDFCBANK'&&e.offsetWidth&&e.getBoundingClientRect().x>950)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 2500
+    }
+   ]
+  },
+  {
+   "name": "fourtf",
+   "steps": [
+    {
+     "mouse": [
+      450,
+      290
+     ],
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='NIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>950)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 2500
+    },
+    {
+     "mouse": [
+      800,
+      290
+     ],
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='NIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>950)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 2500
+    },
+    {
+     "mouse": [
+      450,
+      670
+     ],
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='NIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>950)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 2500
+    },
+    {
+     "mouse": [
+      800,
+      670
+     ],
+     "wait": 900
+    },
+    {
+     "js": "(()=>{const e=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='NIFTY'&&e.offsetWidth&&e.getBoundingClientRect().x>950)[0];if(!e)return 'ERR';e.click();return 'ok'})()",
+     "wait": 2500
+    },
+    {
+     "title": "Minimise the watchlist"
+    },
+    {
+     "mouse": [
+      560,
+      290
+     ],
+     "wait": 900
+    },
+    {
+     "text": "D",
+     "wait": 3000
+    },
+    {
+     "mouse": [
+      1070,
+      290
+     ],
+     "wait": 900
+    },
+    {
+     "text": "1h",
+     "wait": 3000
+    },
+    {
+     "mouse": [
+      560,
+      670
+     ],
+     "wait": 900
+    },
+    {
+     "text": "15m",
+     "wait": 3000
+    },
+    {
+     "mouse": [
+      1070,
+      670
+     ],
+     "wait": 900
+    },
+    {
+     "text": "5m",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "name": "eight",
+   "steps": [
+    {
+     "title": "Number of charts"
+    },
+    {
+     "js": "(() => { const all=[...document.querySelectorAll('*')]; const head=all.find(e=>e.children.length===0 && /CHARTS ON SCREEN/i.test(e.textContent)); if(!head) return 'ERR nohead'; let panel=head.parentElement; while(panel && !/KEEP CHARTS/i.test(panel.textContent)) panel=panel.parentElement; if(!panel) return 'ERR nopanel'; const lab=[...panel.querySelectorAll('*')].find(e=>e.children.length===0 && e.textContent.trim()==='8'); if(!lab) return 'ERR nolabel '; const row=lab.parentElement; const t=[...row.querySelectorAll('button,[data-layout],[title],svg,div')].filter(e=>e!==lab && !e.contains(lab))[0]; (t.closest('button')||t).dispatchEvent(new MouseEvent('click',{bubbles:true})); return 'clicked '+panel.innerText.slice(0,600); })()",
+     "wait": 6000
+    },
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));document.body.click();'ok'",
+     "wait": 600
+    }
+   ]
+  }
+ ]
+}
