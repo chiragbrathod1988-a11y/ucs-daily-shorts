@@ -1,0 +1,13 @@
+{
+ "features": [
+  "Multi-chart layout (fresh angle: own timeframe per chart, crosshair sync, 4 and 8 charts on one screen)"
+ ],
+ "instagram": "https://www.instagram.com/reel/DhosVeLKKLY/",
+ "instagram_story": "queued 2027-01-01 ~07:40 IST",
+ "youtube": "https://www.youtube.com/watch?v=P-YjNl4ACDQ",
+ "tradingview_source": "https://www.tradingview.com/support/solutions/43000693877-why-was-the-connection-closed/ (Essential 2 charts per tab, Plus up to 4, Premium up to 8). Read 1 Jan 2027, but the fetch tool served a stored copy retrieved 2026-12-01, not a live read. The pricing page could not be read (permission prompt unanswered). No price quoted; nothing said about Basic.",
+ "terminal_proof": "term/2027-01-01b/seq-fourtf.png (4 charts, Nifty 5m + others D), seq-foursym.png (same crosshair date on 3 charts), seq-eight.png (8 charts), seq-menu.png (layouts up to 16, Keep charts in step)",
+ "repeat_rule": "7-day repeat (Chirag, 21 Dec 2026): multi-chart last used 18 Dec. Unused features checked first (watchlist export, range bars, chart data export): no TradingView page read today confirmed a current plan for a feature our terminal also has.",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_b917dfae8a10"
+}
