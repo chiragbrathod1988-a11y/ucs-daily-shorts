@@ -1,0 +1,111 @@
+{
+ "date": "2027-01-02",
+ "symbol": "RELIANCE",
+ "tools": [
+  "Indicators"
+ ],
+ "block_writes": true,
+ "sequences": [
+  {
+   "name": "vpsearch",
+   "steps": [
+    {
+     "js": "(()=>{const b=[...document.querySelectorAll('button')].find(e=>/skip tour/i.test(e.innerText));if(b)b.click();return 'ok'})()",
+     "wait": 800
+    },
+    {
+     "title": "Indicators"
+    },
+    {
+     "js": "(()=>{const i=[...document.querySelectorAll('input')].filter(e=>e.offsetWidth>50&&/Search indicators/i.test(e.placeholder)).pop();if(!i)return 'ERR';i.focus();i.value='volume profile';i.dispatchEvent(new Event('input',{bubbles:true}));return 'typed'})()",
+     "wait": 1500
+    }
+   ]
+  },
+  {
+   "name": "vpD",
+   "steps": [
+    {
+     "js": "(()=>{const l=[...document.querySelectorAll('button')].filter(b=>b.offsetWidth&&/^Add/.test(b.innerText.trim())).map(b=>[b,b.parentElement]).filter(x=>/Volume Profile/i.test(x[1].innerText));if(!l.length)return 'ERR none '+[...document.querySelectorAll('button')].filter(b=>b.offsetWidth&&/Add/.test(b.innerText)).map(b=>b.parentElement.innerText).join(';').slice(0,500);l[0][0].click();return l[0][1].outerHTML.slice(0,600)})()",
+     "wait": 4000
+    },
+    {
+     "js": "document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));[...document.querySelectorAll('button')].filter(b=>b.offsetWidth&&/^(×|skip tour)$/i.test(b.innerText.trim())&&b.getBoundingClientRect().x<1100).forEach(b=>b.click());'ok'",
+     "wait": 800
+    },
+    {
+     "title": "Minimise the watchlist",
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "name": "vp1h",
+   "steps": [
+    {
+     "text": "1h",
+     "wait": 6000
+    }
+   ]
+  },
+  {
+   "name": "vp15",
+   "steps": [
+    {
+     "text": "15m",
+     "wait": 6000
+    }
+   ]
+  },
+  {
+   "name": "vpmenu",
+   "steps": [
+    {
+     "title": "Forecasting and measuring"
+    }
+   ]
+  },
+  {
+   "name": "fixed",
+   "steps": [
+    {
+     "js": "(()=>{const l=[...document.querySelectorAll('button,li,[data-cm],[data-tool],div')].filter(e=>e.offsetWidth&&/^Fixed range volume profile/i.test(e.innerText.trim())&&e.innerText.length<90);if(!l.length)return 'ERR none';const e=l.pop();e.click();return e.outerHTML.slice(0,300)})()",
+     "wait": 1500
+    },
+    {
+     "mouse": [
+      650,
+      350
+     ],
+     "wait": 1200
+    },
+    {
+     "mouse": [
+      1000,
+      500
+     ],
+     "wait": 3000
+    }
+   ]
+  },
+  {
+   "name": "anchored",
+   "steps": [
+    {
+     "title": "Forecasting and measuring"
+    },
+    {
+     "js": "(()=>{const l=[...document.querySelectorAll('button,li,[data-cm],[data-tool],div')].filter(e=>e.offsetWidth&&/^Anchored volume profile/i.test(e.innerText.trim())&&e.innerText.length<90);if(!l.length)return 'ERR none';const e=l.pop();e.click();return e.outerHTML.slice(0,300)})()",
+     "wait": 1500
+    },
+    {
+     "mouse": [
+      500,
+      400
+     ],
+     "wait": 3000
+    }
+   ]
+  }
+ ]
+}
