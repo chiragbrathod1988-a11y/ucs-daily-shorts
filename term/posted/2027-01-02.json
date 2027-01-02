@@ -1,0 +1,14 @@
+{
+ "features": [
+  "Volume Profile (fixed range, anchored, visible range)"
+ ],
+ "instagram": "https://www.instagram.com/reel/DhrPwJzBxN-/",
+ "instagram_story": "published 2027-01-02 (post_id 18126641329989859)",
+ "youtube": "https://www.youtube.com/watch?v=EdNrk_i7Tco",
+ "tradingview_source": "https://www.tradingview.com/pricing/ ('Volume profile' listed under Orderflow on the Essential, Plus, Premium and Ultimate cards). Fetch tool served a stored copy retrieved 2027-01-01 04:28 UTC, not a live read. Basic card was missing from the copy, so nothing was said about Basic. No price quoted.",
+ "terminal_proof": "term/2027-01-02/seq-fixed.png, seq-anchored.png (real RELIANCE 15m profiles with POC), seq-vpmenu.png (drawing menu, Volume-based), seq-vpsearch.png (Volume Profile (visible range) in the indicator list; listed only, not added to the chart)",
+ "voice": "Chirag's cloned voice (Ootto, cartesia)",
+ "ootto_job": "job_fd5d2e5aa573",
+ "next_ideas": "Same pricing copy also lists for Essential and up, unused so far: Custom range bars, Auto chart patterns, Spread charts, Indicators on indicators; and Drawings per chart (Basic 30). Check the terminal has them first.",
+ "ops_note": "Ootto upload library is at 190 of 200 files; each run adds about 5 screenshots."
+}
